@@ -1,27 +1,27 @@
 {
   "ok": true,
-  "generatedAt": "2026-12-07T16:54:55.553Z",
-  "updatedAt": "2026-12-07T16:54:54.154Z",
+  "generatedAt": "2026-12-08T16:36:21.394Z",
+  "updatedAt": "2026-12-08T16:36:20.329Z",
   "totalFrequencies": 4005,
   "removedCount": 0,
-  "candidateCount": 1614,
+  "candidateCount": 1599,
   "closedCandidateCount": 0,
   "closedConsensusCount": 0,
-  "successfulSourceCount": 45,
+  "successfulSourceCount": 43,
   "sourcesChecked": 67,
-  "sourcesFailed": 22,
+  "sourcesFailed": 24,
   "changes": {
     "updated": 194,
-    "added": 1,
+    "added": 0,
     "removed": 0,
-    "reviewedOnly": 1419,
-    "channelNamesAdded": 2,
+    "reviewedOnly": 1405,
+    "channelNamesAdded": 3,
     "channelNamesRemoved": 0,
     "closedConsensusRemoved": 0,
     "closedConsensusChannelNamesRemoved": 0,
     "closedConsensusReviewed": 0,
     "protectedMissing": 0,
-    "incompleteNewSkipped": 33,
+    "incompleteNewSkipped": 32,
     "incompleteExistingProtected": 0,
     "removalSkippedReason": "",
     "renamed": 0,
@@ -35,20 +35,19 @@
       "group": "Amos",
       "frequencies": 52,
       "channelEntries": 210,
-      "frequenciesObserved": 1,
-      "channelEntriesObserved": 5,
+      "frequenciesObserved": 0,
+      "channelEntriesObserved": 0,
       "respondingPublishers": [
-        "dthsat.com",
-        "lyngsat.com"
+        "dthsat.com"
       ],
       "completePublishers": []
     },
     {
       "group": "Arabsat / BADR",
       "frequencies": 255,
-      "channelEntries": 1277,
+      "channelEntries": 1293,
       "frequenciesObserved": 41,
-      "channelEntriesObserved": 680,
+      "channelEntriesObserved": 682,
       "respondingPublishers": [
         "dthsat.com",
         "kingofsat.net"
@@ -58,7 +57,7 @@
     {
       "group": "Astra",
       "frequencies": 659,
-      "channelEntries": 881,
+      "channelEntries": 882,
       "frequenciesObserved": 4,
       "channelEntriesObserved": 69,
       "respondingPublishers": [
@@ -92,7 +91,7 @@
     {
       "group": "Eutelsat 16E",
       "frequencies": 389,
-      "channelEntries": 869,
+      "channelEntries": 874,
       "frequenciesObserved": 11,
       "channelEntriesObserved": 281,
       "respondingPublishers": [
@@ -104,7 +103,7 @@
     {
       "group": "Eutelsat 36E",
       "frequencies": 421,
-      "channelEntries": 661,
+      "channelEntries": 662,
       "frequenciesObserved": 30,
       "channelEntriesObserved": 67,
       "respondingPublishers": [
@@ -116,7 +115,7 @@
     {
       "group": "Eutelsat 9E",
       "frequencies": 142,
-      "channelEntries": 628,
+      "channelEntries": 633,
       "frequenciesObserved": 19,
       "channelEntriesObserved": 266,
       "respondingPublishers": [
@@ -128,7 +127,7 @@
     {
       "group": "Hellas Sat",
       "frequencies": 296,
-      "channelEntries": 447,
+      "channelEntries": 448,
       "frequenciesObserved": 16,
       "channelEntriesObserved": 71,
       "respondingPublishers": [
@@ -140,7 +139,7 @@
     {
       "group": "Hot Bird",
       "frequencies": 392,
-      "channelEntries": 1270,
+      "channelEntries": 1278,
       "frequenciesObserved": 30,
       "channelEntriesObserved": 504,
       "respondingPublishers": [
@@ -152,7 +151,7 @@
     {
       "group": "Intelsat",
       "frequencies": 292,
-      "channelEntries": 761,
+      "channelEntries": 764,
       "frequenciesObserved": 12,
       "channelEntriesObserved": 198,
       "respondingPublishers": [
@@ -164,7 +163,7 @@
     {
       "group": "Nilesat",
       "frequencies": 377,
-      "channelEntries": 1723,
+      "channelEntries": 1733,
       "frequenciesObserved": 16,
       "channelEntriesObserved": 218,
       "respondingPublishers": [
@@ -176,7 +175,7 @@
     {
       "group": "Türksat",
       "frequencies": 317,
-      "channelEntries": 501,
+      "channelEntries": 503,
       "frequenciesObserved": 10,
       "channelEntriesObserved": 83,
       "respondingPublishers": [
@@ -187,14 +186,13 @@
     },
     {
       "group": "Yahsat",
-      "frequencies": 79,
-      "channelEntries": 414,
-      "frequenciesObserved": 4,
+      "frequencies": 80,
+      "channelEntries": 417,
+      "frequenciesObserved": 5,
       "channelEntriesObserved": 52,
       "respondingPublishers": [
         "dthsat.com",
-        "kingofsat.net",
-        "lyngsat.com"
+        "kingofsat.net"
       ],
       "completePublishers": []
     }
@@ -215,12 +213,12 @@
     {
       "satelliteGroup": "Arabsat / BADR",
       "frequencies": 255,
-      "services": 1293
+      "services": 1307
     },
     {
       "satelliteGroup": "Astra",
       "frequencies": 659,
-      "services": 882
+      "services": 883
     },
     {
       "satelliteGroup": "Azerspace",
@@ -235,47 +233,47 @@
     {
       "satelliteGroup": "Eutelsat 16E",
       "frequencies": 389,
-      "services": 874
+      "services": 879
     },
     {
       "satelliteGroup": "Eutelsat 36E",
       "frequencies": 421,
-      "services": 662
+      "services": 663
     },
     {
       "satelliteGroup": "Eutelsat 9E",
       "frequencies": 142,
-      "services": 633
+      "services": 638
     },
     {
       "satelliteGroup": "Hellas Sat",
       "frequencies": 296,
-      "services": 448
+      "services": 449
     },
     {
       "satelliteGroup": "Hot Bird",
       "frequencies": 392,
-      "services": 1278
+      "services": 1286
     },
     {
       "satelliteGroup": "Intelsat",
       "frequencies": 292,
-      "services": 764
+      "services": 767
     },
     {
       "satelliteGroup": "Nilesat",
       "frequencies": 377,
-      "services": 1733
+      "services": 1743
     },
     {
       "satelliteGroup": "Türksat",
       "frequencies": 317,
-      "services": 503
+      "services": 505
     },
     {
       "satelliteGroup": "Yahsat",
       "frequencies": 80,
-      "services": 417
+      "services": 422
     }
   ],
   "satelliteIdentityCounts": [
@@ -312,7 +310,7 @@
       "orbitalSlot": "26E",
       "satelliteName": "Arabsat / BADR position",
       "frequencies": 246,
-      "services": 1236
+      "services": 1250
     },
     {
       "satelliteGroup": "Astra",
@@ -368,7 +366,7 @@
       "orbitalSlot": "28.2E",
       "satelliteName": "Astra 2F",
       "frequencies": 2,
-      "services": 79
+      "services": 80
     },
     {
       "satelliteGroup": "Astra",
@@ -410,7 +408,7 @@
       "orbitalSlot": "16E",
       "satelliteName": "Eutelsat 16A",
       "frequencies": 389,
-      "services": 874
+      "services": 879
     },
     {
       "satelliteGroup": "Eutelsat 36E",
@@ -424,7 +422,7 @@
       "orbitalSlot": "36E",
       "satelliteName": "Eutelsat 36D / Express AMU1",
       "frequencies": 413,
-      "services": 637
+      "services": 638
     },
     {
       "satelliteGroup": "Eutelsat 36E",
@@ -438,14 +436,14 @@
       "orbitalSlot": "9E",
       "satelliteName": "Eutelsat 9B",
       "frequencies": 13,
-      "services": 283
+      "services": 287
     },
     {
       "satelliteGroup": "Eutelsat 9E",
       "orbitalSlot": "9E",
       "satelliteName": "Eutelsat 9B / Ka-Sat 9A",
       "frequencies": 129,
-      "services": 350
+      "services": 351
     },
     {
       "satelliteGroup": "Hellas Sat",
@@ -459,7 +457,7 @@
       "orbitalSlot": "39E",
       "satelliteName": "Hellas Sat 3",
       "frequencies": 4,
-      "services": 61
+      "services": 62
     },
     {
       "satelliteGroup": "Hellas Sat",
@@ -480,14 +478,14 @@
       "orbitalSlot": "13E",
       "satelliteName": "Hot Bird 13F/13G",
       "frequencies": 392,
-      "services": 1278
+      "services": 1286
     },
     {
       "satelliteGroup": "Intelsat",
       "orbitalSlot": "68.5E",
       "satelliteName": "Intelsat 20",
       "frequencies": 292,
-      "services": 764
+      "services": 767
     },
     {
       "satelliteGroup": "Nilesat",
@@ -508,7 +506,7 @@
       "orbitalSlot": "7W",
       "satelliteName": "Nilesat 201/301 + Eutelsat 7 West A",
       "frequencies": 217,
-      "services": 1186
+      "services": 1196
     },
     {
       "satelliteGroup": "Nilesat",
@@ -536,7 +534,7 @@
       "orbitalSlot": "42E",
       "satelliteName": "Türksat 4A",
       "frequencies": 12,
-      "services": 142
+      "services": 144
     },
     {
       "satelliteGroup": "Türksat",
@@ -557,7 +555,7 @@
       "orbitalSlot": "52.5E",
       "satelliteName": "Al Yah 1",
       "frequencies": 80,
-      "services": 417
+      "services": 422
     }
   ],
   "satellitePositionPolicy": "v5 merge identity = satelliteGroup + orbitalSlot + satelliteName + frequency + polarity + symbolRate. This prevents accidental merging when multiple physical satellites share one orbital position.",
@@ -684,6 +682,17 @@
       "error": null
     },
     {
+      "id": "lyngsat-yahsat",
+      "name": "LyngSat Al Yah 1",
+      "ok": false,
+      "status": 403,
+      "parseStatus": "http-error",
+      "candidates": 0,
+      "closedCandidates": 0,
+      "coverageOnly": false,
+      "error": null
+    },
+    {
       "id": "lyngsat-hellas",
       "name": "LyngSat Hellas Sat 3/4",
       "ok": false,
@@ -774,6 +783,17 @@
     {
       "id": "lyngsat-amos3-mux-10842",
       "name": "LyngSat Amos 3 10842 V mux",
+      "ok": false,
+      "status": 403,
+      "parseStatus": "http-error",
+      "candidates": 0,
+      "closedCandidates": 0,
+      "coverageOnly": false,
+      "error": null
+    },
+    {
+      "id": "lyngsat-yes-dror1-package",
+      "name": "LyngSat Yes on Dror 1 package",
       "ok": false,
       "status": 403,
       "parseStatus": "http-error",
