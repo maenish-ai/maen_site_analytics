@@ -1,20 +1,20 @@
 {
   "ok": true,
-  "generatedAt": "2026-12-20T10:45:41.225Z",
-  "updatedAt": "2026-12-20T10:45:40.145Z",
+  "generatedAt": "2026-12-21T12:54:25.692Z",
+  "updatedAt": "2026-12-21T12:54:24.841Z",
   "totalFrequencies": 4008,
   "removedCount": 0,
-  "candidateCount": 1593,
+  "candidateCount": 976,
   "closedCandidateCount": 36,
   "closedConsensusCount": 9,
-  "successfulSourceCount": 43,
+  "successfulSourceCount": 15,
   "sourcesChecked": 67,
-  "sourcesFailed": 24,
+  "sourcesFailed": 52,
   "changes": {
-    "updated": 196,
+    "updated": 142,
     "added": 0,
     "removed": 0,
-    "reviewedOnly": 1397,
+    "reviewedOnly": 834,
     "channelNamesAdded": 0,
     "channelNamesRemoved": 0,
     "closedConsensusRemoved": 0,
@@ -45,24 +45,22 @@
     {
       "group": "Arabsat / BADR",
       "frequencies": 255,
-      "channelEntries": 1462,
-      "frequenciesObserved": 40,
-      "channelEntriesObserved": 636,
+      "channelEntries": 1476,
+      "frequenciesObserved": 38,
+      "channelEntriesObserved": 525,
       "respondingPublishers": [
-        "dthsat.com",
-        "kingofsat.net"
+        "dthsat.com"
       ],
       "completePublishers": []
     },
     {
       "group": "Astra",
       "frequencies": 662,
-      "channelEntries": 919,
-      "frequenciesObserved": 7,
-      "channelEntriesObserved": 73,
+      "channelEntries": 920,
+      "frequenciesObserved": 3,
+      "channelEntriesObserved": 4,
       "respondingPublishers": [
-        "dthsat.com",
-        "kingofsat.net"
+        "dthsat.com"
       ],
       "completePublishers": []
     },
@@ -72,9 +70,7 @@
       "channelEntries": 325,
       "frequenciesObserved": 0,
       "channelEntriesObserved": 0,
-      "respondingPublishers": [
-        "kingofsat.net"
-      ],
+      "respondingPublishers": [],
       "completePublishers": []
     },
     {
@@ -83,91 +79,82 @@
       "channelEntries": 161,
       "frequenciesObserved": 0,
       "channelEntriesObserved": 0,
-      "respondingPublishers": [
-        "kingofsat.net"
-      ],
+      "respondingPublishers": [],
       "completePublishers": []
     },
     {
       "group": "Eutelsat 16E",
       "frequencies": 389,
-      "channelEntries": 934,
+      "channelEntries": 939,
       "frequenciesObserved": 11,
       "channelEntriesObserved": 281,
       "respondingPublishers": [
-        "dthsat.com",
-        "kingofsat.net"
+        "dthsat.com"
       ],
       "completePublishers": []
     },
     {
       "group": "Eutelsat 36E",
       "frequencies": 421,
-      "channelEntries": 674,
-      "frequenciesObserved": 30,
-      "channelEntriesObserved": 67,
+      "channelEntries": 675,
+      "frequenciesObserved": 26,
+      "channelEntriesObserved": 63,
       "respondingPublishers": [
-        "dthsat.com",
-        "kingofsat.net"
+        "dthsat.com"
       ],
       "completePublishers": []
     },
     {
       "group": "Eutelsat 9E",
       "frequencies": 142,
-      "channelEntries": 704,
-      "frequenciesObserved": 20,
-      "channelEntriesObserved": 274,
+      "channelEntries": 709,
+      "frequenciesObserved": 12,
+      "channelEntriesObserved": 90,
       "respondingPublishers": [
-        "dthsat.com",
-        "kingofsat.net"
+        "dthsat.com"
       ],
       "completePublishers": []
     },
     {
       "group": "Hellas Sat",
       "frequencies": 296,
-      "channelEntries": 465,
-      "frequenciesObserved": 16,
-      "channelEntriesObserved": 75,
+      "channelEntries": 466,
+      "frequenciesObserved": 12,
+      "channelEntriesObserved": 38,
       "respondingPublishers": [
-        "dthsat.com",
-        "kingofsat.net"
+        "dthsat.com"
       ],
       "completePublishers": []
     },
     {
       "group": "Hot Bird",
       "frequencies": 392,
-      "channelEntries": 1367,
-      "frequenciesObserved": 29,
-      "channelEntriesObserved": 490,
+      "channelEntries": 1374,
+      "frequenciesObserved": 19,
+      "channelEntriesObserved": 123,
       "respondingPublishers": [
-        "dthsat.com",
-        "kingofsat.net"
+        "dthsat.com"
       ],
       "completePublishers": []
     },
     {
       "group": "Intelsat",
       "frequencies": 292,
-      "channelEntries": 800,
+      "channelEntries": 803,
       "frequenciesObserved": 12,
       "channelEntriesObserved": 198,
       "respondingPublishers": [
-        "dthsat.com",
-        "kingofsat.net"
+        "dthsat.com"
       ],
       "completePublishers": []
     },
     {
       "group": "Nilesat",
       "frequencies": 377,
-      "channelEntries": 1859,
-      "frequenciesObserved": 16,
-      "channelEntriesObserved": 220,
+      "channelEntries": 1869,
+      "frequenciesObserved": 0,
+      "channelEntriesObserved": 0,
       "respondingPublishers": [
-        "kingofsat.net",
         "nilesat.org"
       ],
       "completePublishers": []
@@ -175,30 +162,28 @@
     {
       "group": "Türksat",
       "frequencies": 317,
-      "channelEntries": 528,
-      "frequenciesObserved": 10,
-      "channelEntriesObserved": 80,
+      "channelEntries": 530,
+      "frequenciesObserved": 7,
+      "channelEntriesObserved": 29,
       "respondingPublishers": [
-        "dthsat.com",
-        "kingofsat.net"
+        "dthsat.com"
       ],
       "completePublishers": []
     },
     {
       "group": "Yahsat",
       "frequencies": 80,
-      "channelEntries": 444,
-      "frequenciesObserved": 5,
-      "channelEntriesObserved": 53,
+      "channelEntries": 446,
+      "frequenciesObserved": 2,
+      "channelEntriesObserved": 4,
       "respondingPublishers": [
-        "dthsat.com",
-        "kingofsat.net"
+        "dthsat.com"
       ],
       "completePublishers": []
     }
   ],
   "channelAccess": {
-    "observations": 7696,
+    "observations": 5,
     "updated": 0,
     "conflictCount": 0,
     "conflicts": []
@@ -213,7 +198,7 @@
     {
       "satelliteGroup": "Arabsat / BADR",
       "frequencies": 255,
-      "services": 1476
+      "services": 1490
     },
     {
       "satelliteGroup": "Astra",
@@ -233,17 +218,17 @@
     {
       "satelliteGroup": "Eutelsat 16E",
       "frequencies": 389,
-      "services": 939
+      "services": 944
     },
     {
       "satelliteGroup": "Eutelsat 36E",
       "frequencies": 421,
-      "services": 675
+      "services": 676
     },
     {
       "satelliteGroup": "Eutelsat 9E",
       "frequencies": 142,
-      "services": 709
+      "services": 710
     },
     {
       "satelliteGroup": "Hellas Sat",
@@ -253,12 +238,12 @@
     {
       "satelliteGroup": "Hot Bird",
       "frequencies": 392,
-      "services": 1374
+      "services": 1377
     },
     {
       "satelliteGroup": "Intelsat",
       "frequencies": 292,
-      "services": 803
+      "services": 806
     },
     {
       "satelliteGroup": "Nilesat",
@@ -310,7 +295,7 @@
       "orbitalSlot": "26E",
       "satelliteName": "Arabsat / BADR position",
       "frequencies": 246,
-      "services": 1419
+      "services": 1433
     },
     {
       "satelliteGroup": "Astra",
@@ -408,7 +393,7 @@
       "orbitalSlot": "16E",
       "satelliteName": "Eutelsat 16A",
       "frequencies": 389,
-      "services": 939
+      "services": 944
     },
     {
       "satelliteGroup": "Eutelsat 36E",
@@ -422,7 +407,7 @@
       "orbitalSlot": "36E",
       "satelliteName": "Eutelsat 36D / Express AMU1",
       "frequencies": 413,
-      "services": 650
+      "services": 651
     },
     {
       "satelliteGroup": "Eutelsat 36E",
@@ -443,7 +428,7 @@
       "orbitalSlot": "9E",
       "satelliteName": "Eutelsat 9B / Ka-Sat 9A",
       "frequencies": 129,
-      "services": 363
+      "services": 364
     },
     {
       "satelliteGroup": "Hellas Sat",
@@ -478,14 +463,14 @@
       "orbitalSlot": "13E",
       "satelliteName": "Hot Bird 13F/13G",
       "frequencies": 392,
-      "services": 1374
+      "services": 1377
     },
     {
       "satelliteGroup": "Intelsat",
       "orbitalSlot": "68.5E",
       "satelliteName": "Intelsat 20",
       "frequencies": 292,
-      "services": 803
+      "services": 806
     },
     {
       "satelliteGroup": "Nilesat",
@@ -594,6 +579,28 @@
       "error": null
     },
     {
+      "id": "kingofsat-7w-all",
+      "name": "KingOfSat 7W all services",
+      "ok": false,
+      "status": null,
+      "parseStatus": null,
+      "candidates": 0,
+      "closedCandidates": 0,
+      "coverageOnly": false,
+      "error": "This operation was aborted"
+    },
+    {
+      "id": "kingofsat-8w-all",
+      "name": "KingOfSat 8W all services",
+      "ok": false,
+      "status": null,
+      "parseStatus": null,
+      "candidates": 0,
+      "closedCandidates": 0,
+      "coverageOnly": false,
+      "error": "This operation was aborted"
+    },
+    {
       "id": "lyngsat-badr-4-5-6",
       "name": "LyngSat Badr 4/5/6",
       "ok": false,
@@ -627,6 +634,28 @@
       "error": null
     },
     {
+      "id": "kingofsat-26e-all",
+      "name": "KingOfSat 26E all services",
+      "ok": false,
+      "status": null,
+      "parseStatus": null,
+      "candidates": 0,
+      "closedCandidates": 0,
+      "coverageOnly": false,
+      "error": "This operation was aborted"
+    },
+    {
+      "id": "kingofsat-25e-all",
+      "name": "KingOfSat 25.5E all services",
+      "ok": false,
+      "status": null,
+      "parseStatus": null,
+      "candidates": 0,
+      "closedCandidates": 0,
+      "coverageOnly": false,
+      "error": "This operation was aborted"
+    },
+    {
       "id": "lyngsat-hotbird-13e",
       "name": "LyngSat Hot Bird 13F/13G",
       "ok": false,
@@ -638,10 +667,54 @@
       "error": null
     },
     {
+      "id": "kingofsat-hotbird-13e-all",
+      "name": "KingOfSat Hot Bird 13E all services",
+      "ok": false,
+      "status": null,
+      "parseStatus": null,
+      "candidates": 0,
+      "closedCandidates": 0,
+      "coverageOnly": false,
+      "error": "This operation was aborted"
+    },
+    {
+      "id": "kingofsat-hotbird-13e-arabic",
+      "name": "KingOfSat Hot Bird 13E Arabic services",
+      "ok": false,
+      "status": null,
+      "parseStatus": null,
+      "candidates": 0,
+      "closedCandidates": 0,
+      "coverageOnly": false,
+      "error": "This operation was aborted"
+    },
+    {
       "id": "lyngsat-eutelsat-16a",
       "name": "LyngSat Eutelsat 16A",
       "ok": false,
       "status": 403,
+      "parseStatus": "http-error",
+      "candidates": 0,
+      "closedCandidates": 0,
+      "coverageOnly": false,
+      "error": null
+    },
+    {
+      "id": "kingofsat-16e-all",
+      "name": "KingOfSat 16E all services",
+      "ok": false,
+      "status": null,
+      "parseStatus": null,
+      "candidates": 0,
+      "closedCandidates": 0,
+      "coverageOnly": false,
+      "error": "This operation was aborted"
+    },
+    {
+      "id": "kingofsat-16e-freqs-all",
+      "name": "KingOfSat 16E frequency rows",
+      "ok": false,
+      "status": 502,
       "parseStatus": "http-error",
       "candidates": 0,
       "closedCandidates": 0,
@@ -658,6 +731,28 @@
       "closedCandidates": 0,
       "coverageOnly": false,
       "error": null
+    },
+    {
+      "id": "kingofsat-9e-all",
+      "name": "KingOfSat 9E all services",
+      "ok": false,
+      "status": null,
+      "parseStatus": null,
+      "candidates": 0,
+      "closedCandidates": 0,
+      "coverageOnly": false,
+      "error": "This operation was aborted"
+    },
+    {
+      "id": "kingofsat-9e-freqs-all",
+      "name": "KingOfSat 9E frequency rows",
+      "ok": false,
+      "status": null,
+      "parseStatus": null,
+      "candidates": 0,
+      "closedCandidates": 0,
+      "coverageOnly": false,
+      "error": "This operation was aborted"
     },
     {
       "id": "lyngsat-turksat-3a-4a-5b",
@@ -682,6 +777,28 @@
       "error": null
     },
     {
+      "id": "kingofsat-42e-all",
+      "name": "KingOfSat 42E all services",
+      "ok": false,
+      "status": null,
+      "parseStatus": null,
+      "candidates": 0,
+      "closedCandidates": 0,
+      "coverageOnly": false,
+      "error": "This operation was aborted"
+    },
+    {
+      "id": "kingofsat-42e-freqs-all",
+      "name": "KingOfSat 42E frequency rows",
+      "ok": false,
+      "status": null,
+      "parseStatus": null,
+      "candidates": 0,
+      "closedCandidates": 0,
+      "coverageOnly": false,
+      "error": "This operation was aborted"
+    },
+    {
       "id": "lyngsat-yahsat",
       "name": "LyngSat Al Yah 1",
       "ok": false,
@@ -691,6 +808,28 @@
       "closedCandidates": 0,
       "coverageOnly": false,
       "error": null
+    },
+    {
+      "id": "kingofsat-52e-all",
+      "name": "KingOfSat 52.5E all services",
+      "ok": false,
+      "status": null,
+      "parseStatus": null,
+      "candidates": 0,
+      "closedCandidates": 0,
+      "coverageOnly": false,
+      "error": "This operation was aborted"
+    },
+    {
+      "id": "kingofsat-52e-freqs-all",
+      "name": "KingOfSat 52.5E frequency rows",
+      "ok": false,
+      "status": null,
+      "parseStatus": null,
+      "candidates": 0,
+      "closedCandidates": 0,
+      "coverageOnly": false,
+      "error": "This operation was aborted"
     },
     {
       "id": "lyngsat-hellas",
@@ -704,6 +843,28 @@
       "error": null
     },
     {
+      "id": "kingofsat-39e-all",
+      "name": "KingOfSat 39E all services",
+      "ok": false,
+      "status": null,
+      "parseStatus": null,
+      "candidates": 0,
+      "closedCandidates": 0,
+      "coverageOnly": false,
+      "error": "This operation was aborted"
+    },
+    {
+      "id": "kingofsat-39e-freqs-all",
+      "name": "KingOfSat 39E frequency rows",
+      "ok": false,
+      "status": null,
+      "parseStatus": null,
+      "candidates": 0,
+      "closedCandidates": 0,
+      "coverageOnly": false,
+      "error": "This operation was aborted"
+    },
+    {
       "id": "lyngsat-eutelsat-36d-express",
       "name": "LyngSat Eutelsat 36D / Express AMU1",
       "ok": false,
@@ -713,6 +874,28 @@
       "closedCandidates": 0,
       "coverageOnly": false,
       "error": null
+    },
+    {
+      "id": "kingofsat-36e-all",
+      "name": "KingOfSat 36E all services",
+      "ok": false,
+      "status": null,
+      "parseStatus": null,
+      "candidates": 0,
+      "closedCandidates": 0,
+      "coverageOnly": false,
+      "error": "This operation was aborted"
+    },
+    {
+      "id": "kingofsat-36e-freqs-all",
+      "name": "KingOfSat 36E frequency rows",
+      "ok": false,
+      "status": null,
+      "parseStatus": null,
+      "candidates": 0,
+      "closedCandidates": 0,
+      "coverageOnly": false,
+      "error": "This operation was aborted"
     },
     {
       "id": "lyngsat-astra-19",
@@ -737,6 +920,50 @@
       "error": null
     },
     {
+      "id": "kingofsat-19e-all",
+      "name": "KingOfSat Astra 19.2E all services",
+      "ok": false,
+      "status": null,
+      "parseStatus": null,
+      "candidates": 0,
+      "closedCandidates": 0,
+      "coverageOnly": false,
+      "error": "This operation was aborted"
+    },
+    {
+      "id": "kingofsat-28e-all",
+      "name": "KingOfSat Astra 28.2E all services",
+      "ok": false,
+      "status": null,
+      "parseStatus": null,
+      "candidates": 0,
+      "closedCandidates": 0,
+      "coverageOnly": false,
+      "error": "This operation was aborted"
+    },
+    {
+      "id": "kingofsat-19e-freqs-all",
+      "name": "KingOfSat Astra 19.2E frequency rows",
+      "ok": false,
+      "status": null,
+      "parseStatus": null,
+      "candidates": 0,
+      "closedCandidates": 0,
+      "coverageOnly": false,
+      "error": "This operation was aborted"
+    },
+    {
+      "id": "kingofsat-28e-freqs-all",
+      "name": "KingOfSat Astra 28.2E frequency rows",
+      "ok": false,
+      "status": null,
+      "parseStatus": null,
+      "candidates": 0,
+      "closedCandidates": 0,
+      "coverageOnly": false,
+      "error": "This operation was aborted"
+    },
+    {
       "id": "lyngsat-amos",
       "name": "LyngSat Amos 3 / Dror 1",
       "ok": false,
@@ -746,6 +973,28 @@
       "closedCandidates": 0,
       "coverageOnly": false,
       "error": null
+    },
+    {
+      "id": "kingofsat-4w-all",
+      "name": "KingOfSat Amos 4W all services",
+      "ok": false,
+      "status": null,
+      "parseStatus": null,
+      "candidates": 0,
+      "closedCandidates": 0,
+      "coverageOnly": false,
+      "error": "This operation was aborted"
+    },
+    {
+      "id": "kingofsat-4w-freqs-all",
+      "name": "KingOfSat Amos 4W frequency rows",
+      "ok": false,
+      "status": null,
+      "parseStatus": null,
+      "candidates": 0,
+      "closedCandidates": 0,
+      "coverageOnly": false,
+      "error": "This operation was aborted"
     },
     {
       "id": "lyngsat-intelsat-20",
@@ -759,6 +1008,28 @@
       "error": null
     },
     {
+      "id": "kingofsat-68e-all",
+      "name": "KingOfSat 68.5E all services",
+      "ok": false,
+      "status": null,
+      "parseStatus": null,
+      "candidates": 0,
+      "closedCandidates": 0,
+      "coverageOnly": false,
+      "error": "This operation was aborted"
+    },
+    {
+      "id": "kingofsat-68e-freqs-all",
+      "name": "KingOfSat 68.5E frequency rows",
+      "ok": false,
+      "status": null,
+      "parseStatus": null,
+      "candidates": 0,
+      "closedCandidates": 0,
+      "coverageOnly": false,
+      "error": "This operation was aborted"
+    },
+    {
       "id": "lyngsat-azerspace-1",
       "name": "LyngSat Azerspace 1",
       "ok": false,
@@ -768,6 +1039,28 @@
       "closedCandidates": 0,
       "coverageOnly": false,
       "error": null
+    },
+    {
+      "id": "kingofsat-46e-all",
+      "name": "KingOfSat 46E all services",
+      "ok": false,
+      "status": null,
+      "parseStatus": null,
+      "candidates": 0,
+      "closedCandidates": 0,
+      "coverageOnly": false,
+      "error": "This operation was aborted"
+    },
+    {
+      "id": "kingofsat-46e-freqs-all",
+      "name": "KingOfSat 46E frequency rows",
+      "ok": false,
+      "status": null,
+      "parseStatus": null,
+      "candidates": 0,
+      "closedCandidates": 0,
+      "coverageOnly": false,
+      "error": "This operation was aborted"
     },
     {
       "id": "lyngsat-amos3-mux-10806",
