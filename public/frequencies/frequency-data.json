@@ -3,7 +3,7 @@
   "mode": "github-actions-static",
   "servedFrom": "github-actions-static-json",
   "version": "satellite-orbital-structure-2026-05-28-v5",
-  "updatedAt": "2026-12-26T11:37:41.605Z",
+  "updatedAt": "2026-12-27T11:44:54.593Z",
   "count": 4008,
   "removedCount": 0,
   "candidateCount": 1594,
@@ -186,12 +186,12 @@
     {
       "satelliteGroup": "Arabsat / BADR",
       "frequencies": 255,
-      "services": 1560
+      "services": 1574
     },
     {
       "satelliteGroup": "Astra",
       "frequencies": 662,
-      "services": 926
+      "services": 927
     },
     {
       "satelliteGroup": "Azerspace",
@@ -206,47 +206,47 @@
     {
       "satelliteGroup": "Eutelsat 16E",
       "frequencies": 389,
-      "services": 969
+      "services": 974
     },
     {
       "satelliteGroup": "Eutelsat 36E",
       "frequencies": 421,
-      "services": 681
+      "services": 682
     },
     {
       "satelliteGroup": "Eutelsat 9E",
       "frequencies": 142,
-      "services": 735
+      "services": 740
     },
     {
       "satelliteGroup": "Hellas Sat",
       "frequencies": 296,
-      "services": 471
+      "services": 472
     },
     {
       "satelliteGroup": "Hot Bird",
       "frequencies": 392,
-      "services": 1412
+      "services": 1419
     },
     {
       "satelliteGroup": "Intelsat",
       "frequencies": 292,
-      "services": 821
+      "services": 824
     },
     {
       "satelliteGroup": "Nilesat",
       "frequencies": 377,
-      "services": 1919
+      "services": 1929
     },
     {
       "satelliteGroup": "Türksat",
       "frequencies": 317,
-      "services": 540
+      "services": 542
     },
     {
       "satelliteGroup": "Yahsat",
       "frequencies": 80,
-      "services": 456
+      "services": 458
     }
   ],
   "satelliteIdentityCounts": [
@@ -283,7 +283,7 @@
       "orbitalSlot": "26E",
       "satelliteName": "Arabsat / BADR position",
       "frequencies": 246,
-      "services": 1503
+      "services": 1517
     },
     {
       "satelliteGroup": "Astra",
@@ -339,7 +339,7 @@
       "orbitalSlot": "28.2E",
       "satelliteName": "Astra 2F",
       "frequencies": 2,
-      "services": 98
+      "services": 99
     },
     {
       "satelliteGroup": "Astra",
@@ -381,7 +381,7 @@
       "orbitalSlot": "16E",
       "satelliteName": "Eutelsat 16A",
       "frequencies": 389,
-      "services": 969
+      "services": 974
     },
     {
       "satelliteGroup": "Eutelsat 36E",
@@ -395,7 +395,7 @@
       "orbitalSlot": "36E",
       "satelliteName": "Eutelsat 36D / Express AMU1",
       "frequencies": 413,
-      "services": 656
+      "services": 657
     },
     {
       "satelliteGroup": "Eutelsat 36E",
@@ -409,14 +409,14 @@
       "orbitalSlot": "9E",
       "satelliteName": "Eutelsat 9B",
       "frequencies": 13,
-      "services": 366
+      "services": 370
     },
     {
       "satelliteGroup": "Eutelsat 9E",
       "orbitalSlot": "9E",
       "satelliteName": "Eutelsat 9B / Ka-Sat 9A",
       "frequencies": 129,
-      "services": 369
+      "services": 370
     },
     {
       "satelliteGroup": "Hellas Sat",
@@ -430,7 +430,7 @@
       "orbitalSlot": "39E",
       "satelliteName": "Hellas Sat 3",
       "frequencies": 4,
-      "services": 82
+      "services": 83
     },
     {
       "satelliteGroup": "Hellas Sat",
@@ -451,14 +451,14 @@
       "orbitalSlot": "13E",
       "satelliteName": "Hot Bird 13F/13G",
       "frequencies": 392,
-      "services": 1412
+      "services": 1419
     },
     {
       "satelliteGroup": "Intelsat",
       "orbitalSlot": "68.5E",
       "satelliteName": "Intelsat 20",
       "frequencies": 292,
-      "services": 821
+      "services": 824
     },
     {
       "satelliteGroup": "Nilesat",
@@ -479,7 +479,7 @@
       "orbitalSlot": "7W",
       "satelliteName": "Nilesat 201/301 + Eutelsat 7 West A",
       "frequencies": 217,
-      "services": 1372
+      "services": 1382
     },
     {
       "satelliteGroup": "Nilesat",
@@ -507,7 +507,7 @@
       "orbitalSlot": "42E",
       "satelliteName": "Türksat 4A",
       "frequencies": 12,
-      "services": 179
+      "services": 181
     },
     {
       "satelliteGroup": "Türksat",
@@ -528,7 +528,7 @@
       "orbitalSlot": "52.5E",
       "satelliteName": "Al Yah 1",
       "frequencies": 80,
-      "services": 456
+      "services": 458
     }
   ],
   "satellitePositionPolicy": "v5 merge identity = satelliteGroup + orbitalSlot + satelliteName + frequency + polarity + symbolRate. This prevents accidental merging when multiple physical satellites share one orbital position.",
@@ -9088,7 +9088,7 @@
       "sourceUrl": "https://tardod.com/satellites/sat-26e/",
       "officialSourceUrl": "https://www.arabsat.com/arabsat-channels/",
       "verifiedOn": "2026-04-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "",
       "frequencyToleranceMHz": 5,
       "sourceLastUpdated": "KingOfSat 26E most recent updates 2026-04-28",
@@ -9165,7 +9165,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Arabsat / BADR",
@@ -9262,7 +9262,7 @@
       "sourceUrl": "https://tardod.com/satellites/sat-26e/",
       "officialSourceUrl": "https://www.arabsat.com/arabsat-channels/",
       "verifiedOn": "2026-04-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "",
       "frequencyToleranceMHz": 5,
       "sourceLastUpdated": "KingOfSat 26E most recent updates 2026-04-28",
@@ -9429,7 +9429,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Arabsat / BADR",
@@ -9524,7 +9524,7 @@
       "sourceUrl": "https://tardod.com/satellites/sat-26e/",
       "officialSourceUrl": "https://www.arabsat.com/arabsat-channels/",
       "verifiedOn": "2026-04-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "",
       "frequencyToleranceMHz": 5,
       "sourceLastUpdated": "KingOfSat 26E most recent updates 2026-04-28",
@@ -9641,7 +9641,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Arabsat / BADR",
@@ -9711,7 +9711,7 @@
     {
       "satellite": "Arabsat / BADR position",
       "orbit": "26E",
-      "channel": "Qatari mux، Qatar TV، Qatar TV 2، Al Kass One، Al Kass Two، Al Kass Four، Sout al Khaleej 2، Sout al Khaleej 3، Sout al Khaleej 4، Sout al Khaleej Europe، Qatar Radio، Holy Quran Radio (Qatar)، Oryx FM، QBS Radio، Urdu Radio، Name، Qatar TV HD، Qatar 2 + 51 قناة أخرى",
+      "channel": "Qatari mux، Qatar TV، Qatar TV 2، Al Kass One، Al Kass Two، Al Kass Four، Sout al Khaleej 2، Sout al Khaleej 3، Sout al Khaleej 4، Sout al Khaleej Europe، Qatar Radio، Holy Quran Radio (Qatar)، Oryx FM، QBS Radio، Urdu Radio، Name، Qatar TV HD، Qatar 2 + 52 قناة أخرى",
       "frequency": "10770",
       "pol": "V",
       "sr": "27500",
@@ -9790,13 +9790,14 @@
         "47 قناة أخرى",
         "48 قناة أخرى",
         "49 قناة أخرى",
-        "50 قناة أخرى"
+        "50 قناة أخرى",
+        "51 قناة أخرى"
       ],
-      "channelCount": 69,
+      "channelCount": 70,
       "sourceUrl": "https://tardod.com/satellites/sat-26e/",
       "officialSourceUrl": "https://www.arabsat.com/arabsat-channels/",
       "verifiedOn": "2026-04-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "",
       "frequencyToleranceMHz": 5,
       "sourceLastUpdated": "KingOfSat 26E most recent updates 2026-04-28",
@@ -10075,7 +10076,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Arabsat / BADR",
@@ -10432,7 +10433,7 @@
       "channelSource": "KingOfSat match",
       "matchedFrequency": "10890 H 27500",
       "matchTolerance": "+/-5 MHz",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "",
       "frequencyToleranceMHz": 5,
       "sourceLastUpdated": "KingOfSat 26E most recent updates 2026-04-28",
@@ -10541,7 +10542,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Arabsat / BADR",
@@ -10764,13 +10765,13 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-transponder-only",
       "satellite": "Arabsat / BADR position",
       "channelCount": 2,
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Arabsat / BADR",
@@ -11358,7 +11359,7 @@
     {
       "satellite": "Arabsat / BADR position",
       "orbit": "26E",
-      "channel": "Saudi Broadcasting Authority، Saudi TV، Riyadiya TV 2، Riyadiya TV 1، Ekhbariya TV، Thikrayat TV، Quran TV (Saudi Arabia)، Sunna TV (Saudi Arabia)، SBC، Riyadiya TV 3، Quran Radio (Saudi Arabia)، Riyadh Radio، Jeddah Radio، Saudia Radio، International Radio، Neda Radio، Quran TV، (Saudi Arabia) + 14 قناة أخرى",
+      "channel": "Saudi Broadcasting Authority، Saudi TV، Riyadiya TV 2، Riyadiya TV 1، Ekhbariya TV، Thikrayat TV، Quran TV (Saudi Arabia)، Sunna TV (Saudi Arabia)، SBC، Riyadiya TV 3، Quran Radio (Saudi Arabia)، Riyadh Radio، Jeddah Radio، Saudia Radio، International Radio، Neda Radio، Quran TV، (Saudi Arabia) + 15 قناة أخرى",
       "frequency": "11230",
       "pol": "H",
       "sr": "27500",
@@ -11400,16 +11401,17 @@
         "10 قناة أخرى",
         "11 قناة أخرى",
         "12 قناة أخرى",
-        "13 قناة أخرى"
+        "13 قناة أخرى",
+        "14 قناة أخرى"
       ],
-      "channelCount": 32,
+      "channelCount": 33,
       "sourceUrl": "https://tardod.com/satellites/sat-26e/",
       "officialSourceUrl": "https://www.arabsat.com/arabsat-channels/",
       "verifiedOn": "2026-04-28",
       "channelSource": "DTHSat match",
       "matchedFrequency": "11230 H 27500",
       "matchTolerance": "+/-5 MHz",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "",
       "frequencyToleranceMHz": 5,
       "sourceLastUpdated": "KingOfSat 26E most recent updates 2026-04-28",
@@ -11645,7 +11647,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satellite": "Arabsat / BADR position",
@@ -11671,7 +11673,7 @@
       "channelSource": "DTHSat match",
       "matchedFrequency": "11230 V 27500",
       "matchTolerance": "+/-5 MHz",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "",
       "frequencyToleranceMHz": 5,
       "sourceLastUpdated": "KingOfSat 26E most recent updates 2026-04-28",
@@ -11730,7 +11732,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satellite": "Arabsat / BADR position",
@@ -11772,7 +11774,7 @@
       "channelSource": "DTHSat match",
       "matchedFrequency": "11270 V 27500",
       "matchTolerance": "+/-5 MHz",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "",
       "frequencyToleranceMHz": 5,
       "sourceLastUpdated": "KingOfSat 26E most recent updates 2026-04-28",
@@ -12039,7 +12041,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Arabsat / BADR",
@@ -12141,7 +12143,7 @@
     {
       "satellite": "Arabsat / BADR position",
       "orbit": "26E",
-      "channel": "Alaraby TV، Syria TV، Awraas TV، Toyor Aljanah، Qatar Today 2، Feeds، Name، A News، Al Araby TV HD، Syria TV HD، Alaraby 2 HD، Al Rahma TV، Salam TV، Majan TV HD، Algerie 3، Tayba TV، Al Tanasuh TV، Alikhbariya.sy + 42 قناة أخرى",
+      "channel": "Alaraby TV، Syria TV، Awraas TV، Toyor Aljanah، Qatar Today 2، Feeds، Name، A News، Al Araby TV HD، Syria TV HD، Alaraby 2 HD، Al Rahma TV، Salam TV، Majan TV HD، Algerie 3، Tayba TV، Al Tanasuh TV، Alikhbariya.sy + 43 قناة أخرى",
       "frequency": "11310",
       "pol": "V",
       "sr": "30000",
@@ -12211,9 +12213,10 @@
         "38 قناة أخرى",
         "39 قناة أخرى",
         "40 قناة أخرى",
-        "41 قناة أخرى"
+        "41 قناة أخرى",
+        "42 قناة أخرى"
       ],
-      "channelCount": 60,
+      "channelCount": 61,
       "sourceUrl": "https://tardod.com/satellites/sat-26e/",
       "officialSourceUrl": "https://www.arabsat.com/arabsat-channels/",
       "verifiedOn": "2026-04-28",
@@ -12221,7 +12224,7 @@
       "matchedFrequency": "11310 V 30000",
       "matchTolerance": "+/-5 MHz",
       "manualUpdateNote": "تحديث حزمة Es'hailSat المفتوحة حسب KingOfSat.",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "",
       "frequencyToleranceMHz": 5,
       "sourceLastUpdated": "KingOfSat 26E most recent updates 2026-04-28",
@@ -12424,7 +12427,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Arabsat / BADR",
@@ -12520,7 +12523,7 @@
       "sourceUrl": "https://tardod.com/satellites/sat-26e/",
       "officialSourceUrl": "https://www.arabsat.com/arabsat-channels/",
       "verifiedOn": "2026-04-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "",
       "frequencyToleranceMHz": 5,
       "sourceLastUpdated": "KingOfSat 26E most recent updates 2026-04-28",
@@ -12671,7 +12674,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Arabsat / BADR",
@@ -13415,7 +13418,7 @@
       "sourceUrl": "https://tardod.com/satellites/sat-26e/",
       "officialSourceUrl": "https://www.arabsat.com/arabsat-channels/",
       "verifiedOn": "2026-04-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "",
       "frequencyToleranceMHz": 5,
       "sourceLastUpdated": "KingOfSat 26E most recent updates 2026-04-28",
@@ -13528,7 +13531,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Arabsat / BADR",
@@ -13695,7 +13698,7 @@
       "sourceUrl": "https://tardod.com/satellites/sat-26e/",
       "officialSourceUrl": "https://www.arabsat.com/arabsat-channels/",
       "verifiedOn": "2026-04-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "",
       "frequencyToleranceMHz": 5,
       "sourceLastUpdated": "KingOfSat 26E most recent updates 2026-04-28",
@@ -13875,7 +13878,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Arabsat / BADR",
@@ -14285,7 +14288,7 @@
       "sourceUrl": "https://tardod.com/satellites/sat-26e/",
       "officialSourceUrl": "https://www.arabsat.com/arabsat-channels/",
       "verifiedOn": "2026-04-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "",
       "frequencyToleranceMHz": 5,
       "sourceLastUpdated": "KingOfSat 26E most recent updates 2026-04-28",
@@ -14373,7 +14376,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Arabsat / BADR",
@@ -14411,7 +14414,7 @@
     {
       "satellite": "Arabsat / BADR position",
       "orbit": "26E",
-      "channel": "Etisalat، Sharjah TV، MBC Iraq، Sharqiya TV، Alsumaria، Sharjah Radio، Name، Sharqiya from Kalba، MBC Iraq HD، Abu Dhabi Adhan، AlAin Adhan، Fujairah Adhan، Ajman Adhan، UAQ Adhan، RAK Adhan، Gayathi Adhan، Liwa Adhan، Sila Adhan + 37 قناة أخرى",
+      "channel": "Etisalat، Sharjah TV، MBC Iraq، Sharqiya TV، Alsumaria، Sharjah Radio، Name، Sharqiya from Kalba، MBC Iraq HD، Abu Dhabi Adhan، AlAin Adhan، Fujairah Adhan، Ajman Adhan، UAQ Adhan، RAK Adhan، Gayathi Adhan، Liwa Adhan، Sila Adhan + 38 قناة أخرى",
       "frequency": "11862",
       "pol": "V",
       "sr": "27500",
@@ -14476,13 +14479,14 @@
         "33 قناة أخرى",
         "34 قناة أخرى",
         "35 قناة أخرى",
-        "36 قناة أخرى"
+        "36 قناة أخرى",
+        "37 قناة أخرى"
       ],
-      "channelCount": 55,
+      "channelCount": 56,
       "sourceUrl": "https://tardod.com/satellites/sat-26e/",
       "officialSourceUrl": "https://www.arabsat.com/arabsat-channels/",
       "verifiedOn": "2026-04-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "",
       "frequencyToleranceMHz": 5,
       "sourceLastUpdated": "KingOfSat 26E most recent updates 2026-04-28",
@@ -14626,7 +14630,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Arabsat / BADR",
@@ -14663,7 +14667,7 @@
     {
       "satellite": "Arabsat / BADR position",
       "orbit": "26E",
-      "channel": "IRIB، IRIB 1، IRIB 2، IRIB 3، IRIB 4، IRIB 5، IRINN، Amouzesh TV (07-20 UTC)، Quran TV (Iran)، Doc TV، Omid TV (Iran)، Irkala TV، Namayesh TV، Ofogh TV، IFilm Persian، Tamasha، Shoma TV، Varzesh TV + 123 قناة أخرى",
+      "channel": "IRIB، IRIB 1، IRIB 2، IRIB 3، IRIB 4، IRIB 5، IRINN، Amouzesh TV (07-20 UTC)، Quran TV (Iran)، Doc TV، Omid TV (Iran)، Irkala TV، Namayesh TV، Ofogh TV، IFilm Persian، Tamasha، Shoma TV، Varzesh TV + 124 قناة أخرى",
       "frequency": "11881",
       "pol": "H",
       "sr": "27500",
@@ -14814,16 +14818,17 @@
         "119 قناة أخرى",
         "120 قناة أخرى",
         "121 قناة أخرى",
-        "122 قناة أخرى"
+        "122 قناة أخرى",
+        "123 قناة أخرى"
       ],
-      "channelCount": 141,
+      "channelCount": 142,
       "sourceUrl": "https://tardod.com/satellites/sat-26e/",
       "officialSourceUrl": "https://www.arabsat.com/arabsat-channels/",
       "verifiedOn": "2026-04-28",
       "channelSource": "DTHSat match",
       "matchedFrequency": "11881 H 27500",
       "matchTolerance": "+/-5 MHz",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "",
       "frequencyToleranceMHz": 5,
       "sourceLastUpdated": "KingOfSat 26E most recent updates 2026-04-28",
@@ -15084,7 +15089,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Arabsat / BADR",
@@ -15239,7 +15244,7 @@
       "channelSource": "DTHSat match",
       "matchedFrequency": "11919 H 27500",
       "matchTolerance": "+/-5 MHz",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "",
       "frequencyToleranceMHz": 5,
       "sourceLastUpdated": "KingOfSat 26E most recent updates 2026-04-28",
@@ -15291,7 +15296,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Arabsat / BADR",
@@ -15361,7 +15366,7 @@
     {
       "satellite": "Arabsat / BADR position",
       "orbit": "26E",
-      "channel": "Jordan Media City، Alhurra TV Iraq، Alhurra TV، NHK World Japan Radio، Test Card، Alarabiya، ERI TV 1، Asharq News، Radio Zara FM، Dimtsi Hafash، Radio Sawa Iraq، VoA Iraq، Radio Sawa Sudan، VoA Djibouti MW، VoA Djibouti FM، VoA Libya، VoA Ethiopia، Radio Sawa Levant + 40 قناة أخرى",
+      "channel": "Jordan Media City، Alhurra TV Iraq، Alhurra TV، NHK World Japan Radio، Test Card، Alarabiya، ERI TV 1، Asharq News، Radio Zara FM، Dimtsi Hafash، Radio Sawa Iraq، VoA Iraq، Radio Sawa Sudan، VoA Djibouti MW، VoA Djibouti FM، VoA Libya، VoA Ethiopia، Radio Sawa Levant + 41 قناة أخرى",
       "frequency": "11938",
       "pol": "V",
       "sr": "27500",
@@ -15429,13 +15434,14 @@
         "36 قناة أخرى",
         "37 قناة أخرى",
         "38 قناة أخرى",
-        "39 قناة أخرى"
+        "39 قناة أخرى",
+        "40 قناة أخرى"
       ],
-      "channelCount": 58,
+      "channelCount": 59,
       "sourceUrl": "https://tardod.com/satellites/sat-26e/",
       "officialSourceUrl": "https://www.arabsat.com/arabsat-channels/",
       "verifiedOn": "2026-04-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "",
       "frequencyToleranceMHz": 5,
       "sourceLastUpdated": "KingOfSat 26E most recent updates 2026-04-28",
@@ -15556,7 +15562,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Arabsat / BADR",
@@ -15650,7 +15656,7 @@
       "sourceUrl": "https://tardod.com/satellites/sat-26e/",
       "officialSourceUrl": "https://www.arabsat.com/arabsat-channels/",
       "verifiedOn": "2026-04-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "",
       "frequencyToleranceMHz": 5,
       "sourceLastUpdated": "KingOfSat 26E most recent updates 2026-04-28",
@@ -15739,7 +15745,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Arabsat / BADR",
@@ -15809,7 +15815,7 @@
     {
       "satellite": "Arabsat / BADR position",
       "orbit": "26E",
-      "channel": "Lebanese mux، MTV (Lebanon)، One، LBC International، Al Jadeed، Hawacom TV، OTV (Lebanon)، NBN، Arabica TV، Aghani Aghani TV، Télé Liban، Future International، Expo 2020 Channel، MTV Lebanon HD، One HD Channel، LBCI International HD، Al Jadeed HD، Red TV HD + 36 قناة أخرى",
+      "channel": "Lebanese mux، MTV (Lebanon)، One، LBC International، Al Jadeed، Hawacom TV، OTV (Lebanon)، NBN، Arabica TV، Aghani Aghani TV، Télé Liban، Future International، Expo 2020 Channel، MTV Lebanon HD، One HD Channel، LBCI International HD، Al Jadeed HD، Red TV HD + 37 قناة أخرى",
       "frequency": "11977",
       "pol": "V",
       "sr": "27500",
@@ -15873,16 +15879,17 @@
         "32 قناة أخرى",
         "33 قناة أخرى",
         "34 قناة أخرى",
-        "35 قناة أخرى"
+        "35 قناة أخرى",
+        "36 قناة أخرى"
       ],
-      "channelCount": 54,
+      "channelCount": 55,
       "sourceUrl": "https://tardod.com/satellites/sat-26e/",
       "officialSourceUrl": "https://www.arabsat.com/arabsat-channels/",
       "verifiedOn": "2026-04-28",
       "channelSource": "DTHSat match",
       "matchedFrequency": "11977 V 27500",
       "matchTolerance": "+/-5 MHz",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "",
       "frequencyToleranceMHz": 5,
       "sourceLastUpdated": "KingOfSat 26E most recent updates 2026-04-28",
@@ -16072,7 +16079,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Arabsat / BADR",
@@ -16140,7 +16147,7 @@
     {
       "satellite": "Arabsat / BADR position",
       "orbit": "26E",
-      "channel": "Arabsat، France 24 Arabic، BBC Arabic، CNBC Arabiya، Sky News Arabia، France 24 Français، France 24 English، EuroNews English، RTI 1، Radio France Internationale، Sky News Arabia 90.3 FM، Sawt Al Alam، BBC World Service Arabic، BBC World Service English، BBC World Service Horn of Africa، Monte Carlo Doualiya، France 24 (in Arabic)، Sky News Arabia HD + 47 قناة أخرى",
+      "channel": "Arabsat، France 24 Arabic، BBC Arabic، CNBC Arabiya، Sky News Arabia، France 24 Français، France 24 English، EuroNews English، RTI 1، Radio France Internationale، Sky News Arabia 90.3 FM، Sawt Al Alam، BBC World Service Arabic، BBC World Service English، BBC World Service Horn of Africa، Monte Carlo Doualiya، France 24 (in Arabic)، Sky News Arabia HD + 48 قناة أخرى",
       "frequency": "11996",
       "pol": "H",
       "sr": "27500",
@@ -16215,13 +16222,14 @@
         "43 قناة أخرى",
         "44 قناة أخرى",
         "45 قناة أخرى",
-        "46 قناة أخرى"
+        "46 قناة أخرى",
+        "47 قناة أخرى"
       ],
-      "channelCount": 65,
+      "channelCount": 66,
       "sourceUrl": "https://tardod.com/satellites/sat-26e/",
       "officialSourceUrl": "https://www.arabsat.com/arabsat-channels/",
       "verifiedOn": "2026-04-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "",
       "frequencyToleranceMHz": 5,
       "sourceLastUpdated": "KingOfSat 26E most recent updates 2026-04-28",
@@ -16414,7 +16422,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Arabsat / BADR",
@@ -16930,7 +16938,7 @@
       "sourceUrl": "https://tardod.com/satellites/sat-26e/",
       "officialSourceUrl": "https://www.arabsat.com/arabsat-channels/",
       "verifiedOn": "2026-04-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "",
       "frequencyToleranceMHz": 5,
       "sourceLastUpdated": "KingOfSat 26E most recent updates 2026-04-28",
@@ -17105,7 +17113,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Arabsat / BADR",
@@ -17175,7 +17183,7 @@
     {
       "satellite": "Arabsat / BADR position",
       "orbit": "26E",
-      "channel": "Arabsat، TV5Monde Maghreb-Orient، TV5Monde Style HD، France 24 Français، France 24 English، France 24 Arabic، BBC World News Middle East، TRT World، TRT Arabi، Test Card، Monte Carlo Doualiya، Radio France Internationale، Tivi5Monde HD، TV5 Monde Orient HD، France 24 HD (en Francais)، France 24 HD (in English)، France 24 HD (in Arabic)، BBC News + 39 قناة أخرى",
+      "channel": "Arabsat، TV5Monde Maghreb-Orient، TV5Monde Style HD، France 24 Français، France 24 English، France 24 Arabic، BBC World News Middle East، TRT World، TRT Arabi، Test Card، Monte Carlo Doualiya، Radio France Internationale، Tivi5Monde HD، TV5 Monde Orient HD، France 24 HD (en Francais)، France 24 HD (in English)، France 24 HD (in Arabic)، BBC News + 40 قناة أخرى",
       "frequency": "12073",
       "pol": "H",
       "sr": "27500",
@@ -17242,13 +17250,14 @@
         "35 قناة أخرى",
         "36 قناة أخرى",
         "37 قناة أخرى",
-        "38 قناة أخرى"
+        "38 قناة أخرى",
+        "39 قناة أخرى"
       ],
-      "channelCount": 57,
+      "channelCount": 58,
       "sourceUrl": "https://tardod.com/satellites/sat-26e/",
       "officialSourceUrl": "https://www.arabsat.com/arabsat-channels/",
       "verifiedOn": "2026-04-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "",
       "frequencyToleranceMHz": 5,
       "sourceLastUpdated": "KingOfSat 26E most recent updates 2026-04-28",
@@ -17453,7 +17462,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Arabsat / BADR",
@@ -17542,7 +17551,7 @@
       "sourceUrl": "https://tardod.com/satellites/sat-26e/",
       "officialSourceUrl": "https://www.arabsat.com/arabsat-channels/",
       "verifiedOn": "2026-04-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "",
       "frequencyToleranceMHz": 5,
       "sourceLastUpdated": "KingOfSat 26E most recent updates 2026-04-28",
@@ -17627,7 +17636,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Arabsat / BADR",
@@ -17722,7 +17731,7 @@
       "sourceUrl": "https://tardod.com/satellites/sat-26e/",
       "officialSourceUrl": "https://www.arabsat.com/arabsat-channels/",
       "verifiedOn": "2026-04-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "",
       "frequencyToleranceMHz": 5,
       "sourceLastUpdated": "KingOfSat 26E most recent updates 2026-04-28",
@@ -17829,7 +17838,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Arabsat / BADR",
@@ -18268,7 +18277,7 @@
       "sourceUrl": "https://tardod.com/satellites/sat-26e/",
       "officialSourceUrl": "https://www.arabsat.com/arabsat-channels/",
       "verifiedOn": "2026-04-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "",
       "frequencyToleranceMHz": 5,
       "sourceLastUpdated": "KingOfSat 26E most recent updates 2026-04-28",
@@ -18647,7 +18656,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Arabsat / BADR",
@@ -19218,7 +19227,7 @@
       "sourceUrl": "https://tardod.com/satellites/sat-26e/",
       "officialSourceUrl": "https://www.arabsat.com/arabsat-channels/",
       "verifiedOn": "2026-04-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "",
       "frequencyToleranceMHz": 5,
       "sourceLastUpdated": "KingOfSat 26E most recent updates 2026-04-28",
@@ -19451,7 +19460,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Arabsat / BADR",
@@ -19542,7 +19551,7 @@
       "sourceUrl": "https://tardod.com/satellites/sat-26e/",
       "officialSourceUrl": "https://www.arabsat.com/arabsat-channels/",
       "verifiedOn": "2026-04-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "",
       "frequencyToleranceMHz": 5,
       "sourceLastUpdated": "KingOfSat 26E most recent updates 2026-04-28",
@@ -19675,7 +19684,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Arabsat / BADR",
@@ -20129,7 +20138,7 @@
       "sourceUrl": "https://tardod.com/satellites/sat-26e/",
       "officialSourceUrl": "https://www.arabsat.com/arabsat-channels/",
       "verifiedOn": "2026-04-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "",
       "frequencyToleranceMHz": 5,
       "sourceLastUpdated": "KingOfSat 26E most recent updates 2026-04-28",
@@ -20291,7 +20300,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Arabsat / BADR",
@@ -20328,7 +20337,7 @@
     {
       "satellite": "Arabsat / BADR position",
       "orbit": "26E",
-      "channel": "Canal Atlas، Ennahar TV، Numidia TV، 2M National، Medi 1 TV Arabic، Télé Maroc، Radio 2M، Medi 1 Maghreb، Medi 1 Afrique، Endowment TV، G-Eye TV، Star Plus TV Ghana، Newday TV، Pemsan TV، Atenpong Dorcy TV، Iron TV، Hana TV، Tevah TV + 61 قناة أخرى",
+      "channel": "Canal Atlas، Ennahar TV، Numidia TV، 2M National، Medi 1 TV Arabic، Télé Maroc، Radio 2M، Medi 1 Maghreb، Medi 1 Afrique، Endowment TV، G-Eye TV، Star Plus TV Ghana، Newday TV، Pemsan TV، Atenpong Dorcy TV، Iron TV، Hana TV، Tevah TV + 62 قناة أخرى",
       "frequency": "12303",
       "pol": "H",
       "sr": "27500",
@@ -20417,13 +20426,14 @@
         "57 قناة أخرى",
         "58 قناة أخرى",
         "59 قناة أخرى",
-        "60 قناة أخرى"
+        "60 قناة أخرى",
+        "61 قناة أخرى"
       ],
-      "channelCount": 79,
+      "channelCount": 80,
       "sourceUrl": "https://tardod.com/satellites/sat-26e/",
       "officialSourceUrl": "https://www.arabsat.com/arabsat-channels/",
       "verifiedOn": "2026-04-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "",
       "frequencyToleranceMHz": 5,
       "sourceLastUpdated": "KingOfSat 26E most recent updates 2026-04-28",
@@ -20497,7 +20507,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Arabsat / BADR",
@@ -20595,7 +20605,7 @@
       "channelSource": "DTHSat match",
       "matchedFrequency": "12341 H 27500",
       "matchTolerance": "+/-5 MHz",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "",
       "frequencyToleranceMHz": 5,
       "sourceLastUpdated": "KingOfSat 26E most recent updates 2026-04-28",
@@ -20716,7 +20726,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Arabsat / BADR",
@@ -21304,7 +21314,7 @@
       "channelSource": "DTHSat match",
       "matchedFrequency": "12399 V 27500",
       "matchTolerance": "+/-5 MHz",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "",
       "frequencyToleranceMHz": 5,
       "sourceLastUpdated": "KingOfSat 26E most recent updates 2026-04-28",
@@ -21384,7 +21394,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Arabsat / BADR",
@@ -21519,7 +21529,7 @@
     {
       "satellite": "Arabsat / BADR position",
       "orbit": "26E",
-      "channel": "IEN Doros، IEN Doros 1، IEN Doros 2، IEN Doros 3، IEN Doros 4، IEN Doros 5، IEN Doros 6، IEN Doros 7، IEN Doros 8، IEN Doros 9، IEN Doros 10، IEN Doros 11، IEN Doros 12، IEN Doros TV، IEN Doros 13، IEN Doros 14، IEN Doros 15، IEN Doros 16 + 51 قناة أخرى",
+      "channel": "IEN Doros، IEN Doros 1، IEN Doros 2، IEN Doros 3، IEN Doros 4، IEN Doros 5، IEN Doros 6، IEN Doros 7، IEN Doros 8، IEN Doros 9، IEN Doros 10، IEN Doros 11، IEN Doros 12، IEN Doros TV، IEN Doros 13، IEN Doros 14، IEN Doros 15، IEN Doros 16 + 52 قناة أخرى",
       "frequency": "12437",
       "pol": "V",
       "sr": "27500",
@@ -21598,16 +21608,17 @@
         "47 قناة أخرى",
         "48 قناة أخرى",
         "49 قناة أخرى",
-        "50 قناة أخرى"
+        "50 قناة أخرى",
+        "51 قناة أخرى"
       ],
-      "channelCount": 69,
+      "channelCount": 70,
       "sourceUrl": "https://tardod.com/satellites/sat-26e/",
       "officialSourceUrl": "https://www.arabsat.com/arabsat-channels/",
       "verifiedOn": "2026-04-28",
       "channelSource": "DTHSat match",
       "matchedFrequency": "12437 V 27500",
       "matchTolerance": "+/-5 MHz",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "",
       "frequencyToleranceMHz": 5,
       "sourceLastUpdated": "KingOfSat 26E most recent updates 2026-04-28",
@@ -21729,7 +21740,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Arabsat / BADR",
@@ -21829,7 +21840,7 @@
       "channelSource": "DTHSat match",
       "matchedFrequency": "12456 H 27500",
       "matchTolerance": "+/-5 MHz",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "",
       "frequencyToleranceMHz": 5,
       "sourceLastUpdated": "KingOfSat 26E most recent updates 2026-04-28",
@@ -22020,7 +22031,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Arabsat / BADR",
@@ -22090,7 +22101,7 @@
     {
       "satellite": "Arabsat / BADR position",
       "orbit": "26E",
-      "channel": "Al-Majd Network، Al-Majd Public Channel، Al-Majd Holy Quran، Al-Majd Al Hadeeth Al Nabawy، Al-Majd Scientific، Al Alam Al Yawm، Al-Majd Documentary، Al-Majd Al Tabeeaiyah، [Radio Daal info card]، Al-Majd Kids، Besma، Rawdah، Fakir wa Ela'ab، Masah، (Almajd Feeds)، Radio Daal، Name، Al Majd Space Channel + 61 قناة أخرى",
+      "channel": "Al-Majd Network، Al-Majd Public Channel، Al-Majd Holy Quran، Al-Majd Al Hadeeth Al Nabawy، Al-Majd Scientific، Al Alam Al Yawm، Al-Majd Documentary، Al-Majd Al Tabeeaiyah، [Radio Daal info card]، Al-Majd Kids، Besma، Rawdah، Fakir wa Ela'ab، Masah، (Almajd Feeds)، Radio Daal، Name، Al Majd Space Channel + 62 قناة أخرى",
       "frequency": "12476",
       "pol": "V",
       "sr": "27500",
@@ -22179,16 +22190,17 @@
         "57 قناة أخرى",
         "58 قناة أخرى",
         "59 قناة أخرى",
-        "60 قناة أخرى"
+        "60 قناة أخرى",
+        "61 قناة أخرى"
       ],
-      "channelCount": 79,
+      "channelCount": 80,
       "sourceUrl": "https://tardod.com/satellites/sat-26e/",
       "officialSourceUrl": "https://www.arabsat.com/arabsat-channels/",
       "verifiedOn": "2026-04-28",
       "channelSource": "DTHSat match",
       "matchedFrequency": "12476 V 27500",
       "matchTolerance": "+/-5 MHz",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "",
       "frequencyToleranceMHz": 5,
       "sourceLastUpdated": "KingOfSat 26E most recent updates 2026-04-28",
@@ -22352,7 +22364,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Arabsat / BADR",
@@ -22422,7 +22434,7 @@
     {
       "satellite": "Arabsat / BADR position",
       "orbit": "26E",
-      "channel": "Kuwait TV، KTV 1، KTV 2 (Kuwait)، KTV Sport، KTV Sport Plus، KTV Ethraa، KTV Arabe، Al-Majlis TV، KTV Al Qurain، KTV Khallik Bilbait، Kuwait Radio One، Kuwait Radio Two، AlQuran Alkarem، Easy 92.5، Kuwait FM، Super Station، The Old Arabic Singing، Traditional Station + 40 قناة أخرى",
+      "channel": "Kuwait TV، KTV 1، KTV 2 (Kuwait)، KTV Sport، KTV Sport Plus، KTV Ethraa، KTV Arabe، Al-Majlis TV، KTV Al Qurain، KTV Khallik Bilbait، Kuwait Radio One، Kuwait Radio Two، AlQuran Alkarem، Easy 92.5، Kuwait FM، Super Station، The Old Arabic Singing، Traditional Station + 41 قناة أخرى",
       "frequency": "12523",
       "pol": "H",
       "sr": "27500",
@@ -22490,13 +22502,14 @@
         "36 قناة أخرى",
         "37 قناة أخرى",
         "38 قناة أخرى",
-        "39 قناة أخرى"
+        "39 قناة أخرى",
+        "40 قناة أخرى"
       ],
-      "channelCount": 58,
+      "channelCount": 59,
       "sourceUrl": "https://tardod.com/satellites/sat-26e/",
       "officialSourceUrl": "https://www.arabsat.com/arabsat-channels/",
       "verifiedOn": "2026-04-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "",
       "frequencyToleranceMHz": 5,
       "sourceLastUpdated": "KingOfSat 26E most recent updates 2026-04-28",
@@ -22699,7 +22712,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Arabsat / BADR",
@@ -22737,7 +22750,7 @@
     {
       "satellite": "Arabsat / BADR position",
       "orbit": "26E",
-      "channel": "Noor TV، [Agar TV test card]، Sudania 24 TV، Neelain TV، Sudan Drama، Sudan TV، Sudan Music، Sudan Sport، [Sudan Monwaat test card]، Holy Quran Radio (Sudan)، Sudan Radio FM 100 (Sudan)، Sudan Radio، Darfur FM، Albasira FM، Al Quwat Al Musallaha، Al Rabaa 94 FM، Sports FM 104، Bladi Sudan + 40 قناة أخرى",
+      "channel": "Noor TV، [Agar TV test card]، Sudania 24 TV، Neelain TV، Sudan Drama، Sudan TV، Sudan Music، Sudan Sport، [Sudan Monwaat test card]، Holy Quran Radio (Sudan)، Sudan Radio FM 100 (Sudan)، Sudan Radio، Darfur FM، Albasira FM، Al Quwat Al Musallaha، Al Rabaa 94 FM، Sports FM 104، Bladi Sudan + 41 قناة أخرى",
       "frequency": "12523",
       "pol": "V",
       "sr": "27500",
@@ -22805,13 +22818,14 @@
         "36 قناة أخرى",
         "37 قناة أخرى",
         "38 قناة أخرى",
-        "39 قناة أخرى"
+        "39 قناة أخرى",
+        "40 قناة أخرى"
       ],
-      "channelCount": 58,
+      "channelCount": 59,
       "sourceUrl": "https://tardod.com/satellites/sat-26e/",
       "officialSourceUrl": "https://www.arabsat.com/arabsat-channels/",
       "verifiedOn": "2026-04-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "",
       "frequencyToleranceMHz": 5,
       "sourceLastUpdated": "KingOfSat 26E most recent updates 2026-04-28",
@@ -23014,7 +23028,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Arabsat / BADR",
@@ -23148,7 +23162,7 @@
       "sourceUrl": "https://tardod.com/satellites/sat-26e/",
       "officialSourceUrl": "https://www.arabsat.com/arabsat-channels/",
       "verifiedOn": "2026-04-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "",
       "frequencyToleranceMHz": 5,
       "sourceLastUpdated": "KingOfSat 26E most recent updates 2026-04-28",
@@ -23222,7 +23236,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Arabsat / BADR",
@@ -23780,7 +23794,7 @@
       "channelSource": "DTHSat match",
       "matchedFrequency": "12643 H 27500",
       "matchTolerance": "+/-5 MHz",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "",
       "frequencyToleranceMHz": 5,
       "sourceLastUpdated": "KingOfSat 26E most recent updates 2026-04-28",
@@ -23887,7 +23901,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Arabsat / BADR",
@@ -24250,13 +24264,13 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-transponder-only",
       "satellite": "Arabsat / BADR position",
       "channelCount": 14,
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Arabsat / BADR",
@@ -33789,7 +33803,7 @@
       "channelCount": 13,
       "sourceUrl": "https://www.lyngsat.com/tvchannels/de/ZDF.html",
       "verifiedOn": "2026-05-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "sourceLastUpdated": "LyngSat ZDF reference",
       "sourceAuditUrl": "https://www.lyngsat.com/tvchannels/de/ZDF.html",
       "updatePolicy": "daily-refreshed-official",
@@ -33949,7 +33963,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Astra",
@@ -34246,7 +34260,7 @@
       "sourceUrl": "https://www.lyngsat.com/Astra-2E-2F-2G.html",
       "officialSourceUrl": "https://www.lyngsat.com/Astra-2E-2F-2G.html",
       "verifiedOn": "2026-05-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "2026-05-28",
       "frequencyToleranceMHz": 5,
       "sourceLastUpdated": "LyngSat Astra 2E/2F/2G checked 2026-05-26",
@@ -34390,7 +34404,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Astra",
@@ -34620,13 +34634,13 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-table-block",
       "satellite": "Astra 2E/2F/2G",
       "channelCount": 6,
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Astra",
@@ -37193,13 +37207,13 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-table-block",
       "satellite": "Astra 2E/2F/2G",
       "channelCount": 9,
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Astra",
@@ -38212,13 +38226,13 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-table-block",
       "satellite": "Astra 2E/2F/2G",
       "channelCount": 10,
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Astra",
@@ -47181,7 +47195,7 @@
     {
       "satellite": "Astra 2F",
       "orbit": "28.2E",
-      "channel": "Talking Pictures TV، That's TV UK، Quest، Dave، Drama، True Crime X، Legend Xtra، True Crime X Ireland، Legend، PBS America، True Crime، True Crime Ireland، True Crime +1، 1، Legend Xtra +1، Babenation، High Street TV، STV North + 62 قناة أخرى",
+      "channel": "Talking Pictures TV، That's TV UK، Quest، Dave، Drama، True Crime X، Legend Xtra، True Crime X Ireland، Legend، PBS America، True Crime، True Crime Ireland، True Crime +1، 1، Legend Xtra +1، Babenation، High Street TV، STV North + 63 قناة أخرى",
       "frequency": "11344",
       "pol": "V",
       "sr": "27500",
@@ -47271,12 +47285,13 @@
         "58 قناة أخرى",
         "59 قناة أخرى",
         "60 قناة أخرى",
-        "61 قناة أخرى"
+        "61 قناة أخرى",
+        "62 قناة أخرى"
       ],
-      "channelCount": 80,
+      "channelCount": 81,
       "sourceUrl": "https://www.lyngsat.com/freetv/United-Kingdom.html",
       "verifiedOn": "2026-05-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "sourceLastUpdated": "LyngSat Free TV UK reference",
       "sourceAuditUrl": "https://www.lyngsat.com/freetv/United-Kingdom.html",
       "updatePolicy": "daily-refreshed-official",
@@ -47392,7 +47407,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satellite": "Astra 2F",
@@ -47429,7 +47444,7 @@
       "channelCount": 17,
       "sourceUrl": "https://www.lyngsat.com/Astra-2E-2F-2G.html",
       "verifiedOn": "2026-05-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "sourceLastUpdated": "LyngSat Astra 2E/2F/2G last updated 2026-05-26",
       "sourceAuditUrl": "https://www.lyngsat.com/Astra-2E-2F-2G.html",
       "updatePolicy": "daily-refreshed-official",
@@ -47491,7 +47506,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satellite": "Astra 2G",
@@ -60847,7 +60862,7 @@
     {
       "satellite": "Eutelsat 16A",
       "orbit": "16E",
-      "channel": "Vision 4، 2s Tv، Crtv، Hadi Tv 5، Sen Tv، Crtv News، Label Tv، Christ Live، Rtb Tv (Burkina Faso)، Vision 4 Rca، Crtv Sports And Entertainment، Lm Tv Français، Arewa 24، Ortb Tv، Golfe Tv Africa، France 24 Français، Asonga Tv، Equinoxe Tv + 58 قناة أخرى",
+      "channel": "Vision 4، 2s Tv، Crtv، Hadi Tv 5، Sen Tv، Crtv News، Label Tv، Christ Live، Rtb Tv (Burkina Faso)، Vision 4 Rca، Crtv Sports And Entertainment، Lm Tv Français، Arewa 24، Ortb Tv، Golfe Tv Africa، France 24 Français، Asonga Tv، Equinoxe Tv + 59 قناة أخرى",
       "frequency": "10804",
       "pol": "H",
       "sr": "30000",
@@ -60933,13 +60948,14 @@
         "54 قناة أخرى",
         "55 قناة أخرى",
         "56 قناة أخرى",
-        "57 قناة أخرى"
+        "57 قناة أخرى",
+        "58 قناة أخرى"
       ],
-      "channelCount": 76,
+      "channelCount": 77,
       "sourceUrl": "https://www.lyngsat.com/Eutelsat-16A.html",
       "officialSourceUrl": "https://www.lyngsat.com/Eutelsat-16A.html",
       "verifiedOn": "2026-05-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "2026-05-28",
       "frequencyToleranceMHz": 5,
       "sourceLastUpdated": "LyngSat Eutelsat 16A and mux pages checked 2026-05-24/26",
@@ -61126,7 +61142,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Eutelsat 16E",
@@ -61220,7 +61236,7 @@
       "sourceUrl": "https://www.lyngsat.com/muxes/Eutelsat-16A_Europe-B_10845-H.html",
       "officialSourceUrl": "https://www.lyngsat.com/muxes/Eutelsat-16A_Europe-B_10845-H.html",
       "verifiedOn": "2026-05-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "2026-05-28",
       "frequencyToleranceMHz": 5,
       "sourceLastUpdated": "LyngSat Eutelsat 16A mux checked 2026-04-30/05-24",
@@ -61377,7 +61393,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Eutelsat 16E",
@@ -65661,7 +65677,7 @@
       "channelCount": 3,
       "sourceUrl": "https://www.lyngsat.com/Eutelsat-16A.html",
       "verifiedOn": "2026-05-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "sourceLastUpdated": "LyngSat Eutelsat 16A last updated 2026-05-26",
       "sourceAuditUrl": "https://www.lyngsat.com/Eutelsat-16A.html",
       "updatePolicy": "daily-refreshed-official",
@@ -65717,7 +65733,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Eutelsat 16E",
@@ -66270,7 +66286,7 @@
       "sourceUrl": "https://www.lyngsat.com/Eutelsat-16A.html",
       "officialSourceUrl": "https://www.lyngsat.com/Eutelsat-16A.html",
       "verifiedOn": "2026-05-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "2026-05-28",
       "frequencyToleranceMHz": 5,
       "sourceLastUpdated": "LyngSat Eutelsat 16A checked 2026-05-26",
@@ -66371,7 +66387,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Eutelsat 16E",
@@ -66506,7 +66522,7 @@
     {
       "satellite": "Eutelsat 16A",
       "orbit": "16E",
-      "channel": "Team:Media، Bn 2، Bn Music، Bn، Aljazeera Balkans، Minimax Serbia، Eurochannel، P-Tv، Super Sat، Tv Duga +، Amc Balkan، 101 Tv، B1، Radio Stari Grad، Kalman Radio، Vip Radio، Radio Bir، Radio Bn + 105 قناة أخرى",
+      "channel": "Team:Media، Bn 2، Bn Music، Bn، Aljazeera Balkans، Minimax Serbia، Eurochannel، P-Tv، Super Sat، Tv Duga +، Amc Balkan، 101 Tv، B1، Radio Stari Grad، Kalman Radio، Vip Radio، Radio Bir، Radio Bn + 106 قناة أخرى",
       "frequency": "11262",
       "pol": "H",
       "sr": "30000",
@@ -66639,12 +66655,13 @@
         "101 قناة أخرى",
         "102 قناة أخرى",
         "103 قناة أخرى",
-        "104 قناة أخرى"
+        "104 قناة أخرى",
+        "105 قناة أخرى"
       ],
-      "channelCount": 123,
+      "channelCount": 124,
       "sourceUrl": "https://www.lyngsat.com/Eutelsat-16A.html",
       "verifiedOn": "2026-05-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "sourceLastUpdated": "LyngSat Eutelsat 16A last updated 2026-05-26",
       "sourceAuditUrl": "https://www.lyngsat.com/Eutelsat-16A.html",
       "updatePolicy": "daily-refreshed-official",
@@ -66793,7 +66810,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Eutelsat 16E",
@@ -67578,7 +67595,7 @@
     {
       "satellite": "Eutelsat 16A",
       "orbit": "16E",
-      "channel": "Total Tv، Canal + Réunion، Bleu Fm، Kolo Fm، Aceem Radio، Best Fm (Mauritius)، Europe 1، Exo Fm، Free Dom 1، Jazz Radio، Kool Fm، Latina، Ma Fm، Radio Nova (France)، Nrj Réunion، Radio One (Mauritius)، Radio Don Bosco، Record Fm + 66 قناة أخرى",
+      "channel": "Total Tv، Canal + Réunion، Bleu Fm، Kolo Fm، Aceem Radio، Best Fm (Mauritius)، Europe 1، Exo Fm، Free Dom 1، Jazz Radio، Kool Fm، Latina، Ma Fm، Radio Nova (France)، Nrj Réunion، Radio One (Mauritius)، Radio Don Bosco، Record Fm + 67 قناة أخرى",
       "frequency": "11471",
       "pol": "H",
       "sr": "30000",
@@ -67672,12 +67689,13 @@
         "62 قناة أخرى",
         "63 قناة أخرى",
         "64 قناة أخرى",
-        "65 قناة أخرى"
+        "65 قناة أخرى",
+        "66 قناة أخرى"
       ],
-      "channelCount": 84,
+      "channelCount": 85,
       "sourceUrl": "https://www.lyngsat.com/Eutelsat-16A.html",
       "verifiedOn": "2026-05-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "sourceLastUpdated": "LyngSat Eutelsat 16A last updated 2026-05-26",
       "sourceAuditUrl": "https://www.lyngsat.com/Eutelsat-16A.html",
       "updatePolicy": "daily-refreshed-official",
@@ -67811,7 +67829,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Eutelsat 16E",
@@ -67967,7 +67985,7 @@
       "sourceUrl": "https://www.lyngsat.com/packages/Max-TV.html",
       "officialSourceUrl": "https://www.lyngsat.com/packages/Max-TV.html",
       "verifiedOn": "2026-05-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "2026-05-28",
       "frequencyToleranceMHz": 5,
       "sourceLastUpdated": "LyngSat Max TV on Eutelsat 16A checked",
@@ -68053,7 +68071,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Eutelsat 16E",
@@ -68475,7 +68493,7 @@
       "sourceUrl": "https://www.lyngsat.com/packages/Max-TV.html",
       "officialSourceUrl": "https://www.lyngsat.com/packages/Max-TV.html",
       "verifiedOn": "2026-05-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "2026-05-28",
       "frequencyToleranceMHz": 5,
       "sourceLastUpdated": "LyngSat Max TV on Eutelsat 16A checked",
@@ -68578,7 +68596,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Eutelsat 16E",
@@ -68975,7 +68993,7 @@
     {
       "satellite": "Eutelsat 16A",
       "orbit": "16E",
-      "channel": "Oiv، Hrt 1، Hrt 2، Hrt 3، Hrt 4، Hrt International، Adria Music Tv، Folx Slovenija، One 1 Adria، Tv Slovenija 1، Tv Slovenija 2، Tv Slovenija 3، Hr Prvi Program، Hr Drugi Program، Hr Treci Program، Glas Hrvatske، Hrvatski Katolicki Radio، Prvi + 43 قناة أخرى",
+      "channel": "Oiv، Hrt 1، Hrt 2، Hrt 3، Hrt 4، Hrt International، Adria Music Tv، Folx Slovenija، One 1 Adria، Tv Slovenija 1، Tv Slovenija 2، Tv Slovenija 3، Hr Prvi Program، Hr Drugi Program، Hr Treci Program، Glas Hrvatske، Hrvatski Katolicki Radio، Prvi + 44 قناة أخرى",
       "frequency": "11637",
       "pol": "V",
       "sr": "30000",
@@ -69046,13 +69064,14 @@
         "39 قناة أخرى",
         "40 قناة أخرى",
         "41 قناة أخرى",
-        "42 قناة أخرى"
+        "42 قناة أخرى",
+        "43 قناة أخرى"
       ],
-      "channelCount": 61,
+      "channelCount": 62,
       "sourceUrl": "https://www.lyngsat.com/Eutelsat-16A.html",
       "officialSourceUrl": "https://www.lyngsat.com/Eutelsat-16A.html",
       "verifiedOn": "2026-05-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "2026-05-28",
       "frequencyToleranceMHz": 5,
       "sourceLastUpdated": "LyngSat Eutelsat 16A checked 2026-05-26",
@@ -69154,7 +69173,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Eutelsat 16E",
@@ -70955,7 +70974,7 @@
     {
       "satellite": "Eutelsat 16A",
       "orbit": "16E",
-      "channel": "Tfm، L'obs Tv، Tfm Religions، Nw Sport 1، Tvt، Nw Info، Nw Cinema، Infotv، Dbs، Tv (Cameroon)، Loveworld Xp، Dieu Tv، Bf1، Nw Magazine، Unafrica Tv، La Beninoise Tv، La Chrétienne Tv، Qtv Gambia + 77 قناة أخرى",
+      "channel": "Tfm، L'obs Tv، Tfm Religions، Nw Sport 1، Tvt، Nw Info، Nw Cinema، Infotv، Dbs، Tv (Cameroon)، Loveworld Xp، Dieu Tv، Bf1، Nw Magazine، Unafrica Tv، La Beninoise Tv، La Chrétienne Tv، Qtv Gambia + 78 قناة أخرى",
       "frequency": "12562",
       "pol": "H",
       "sr": "30000",
@@ -71060,13 +71079,14 @@
         "73 قناة أخرى",
         "74 قناة أخرى",
         "75 قناة أخرى",
-        "76 قناة أخرى"
+        "76 قناة أخرى",
+        "77 قناة أخرى"
       ],
-      "channelCount": 95,
+      "channelCount": 96,
       "sourceUrl": "https://www.lyngsat.com/Eutelsat-16A.html",
       "officialSourceUrl": "https://www.lyngsat.com/Eutelsat-16A.html",
       "verifiedOn": "2026-05-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "2026-05-28",
       "frequencyToleranceMHz": 5,
       "sourceLastUpdated": "LyngSat Eutelsat 16A checked 2026-05-26",
@@ -71169,7 +71189,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Eutelsat 16E",
@@ -75251,13 +75271,13 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-transponder-only",
       "satellite": "Eutelsat 16A",
       "channelCount": 2,
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Eutelsat 16E",
@@ -76205,13 +76225,13 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-table-block",
       "satellite": "Eutelsat 36D / Express AMU1",
       "channelCount": 2,
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Eutelsat 36E",
@@ -76933,13 +76953,13 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-transponder-only",
       "satellite": "Eutelsat 36D / Express AMU1",
       "channelCount": 2,
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Eutelsat 36E",
@@ -76967,13 +76987,13 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-transponder-only",
       "satellite": "Eutelsat 36D / Express AMU1",
       "channelCount": 2,
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Eutelsat 36E",
@@ -77001,13 +77021,13 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-transponder-only",
       "satellite": "Eutelsat 36D / Express AMU1",
       "channelCount": 2,
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Eutelsat 36E",
@@ -77147,13 +77167,13 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-transponder-only",
       "satellite": "Eutelsat 36D / Express AMU1",
       "channelCount": 2,
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Eutelsat 36E",
@@ -77869,13 +77889,13 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-table-block",
       "satellite": "Eutelsat 36D / Express AMU1",
       "channelCount": 2,
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Eutelsat 36E",
@@ -78589,13 +78609,13 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-table-block",
       "satellite": "Eutelsat 36D / Express AMU1",
       "channelCount": 3,
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Eutelsat 36E",
@@ -79989,13 +80009,13 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-table-block",
       "satellite": "Eutelsat 36D / Express AMU1",
       "channelCount": 2,
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Eutelsat 36E",
@@ -82550,13 +82570,13 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-transponder-only",
       "satellite": "Eutelsat 36D / Express AMU1",
       "channelCount": 2,
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Eutelsat 36E",
@@ -82782,13 +82802,13 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-transponder-only",
       "satellite": "Eutelsat 36D / Express AMU1",
       "channelCount": 2,
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Eutelsat 36E",
@@ -82849,13 +82869,13 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-transponder-only",
       "satellite": "Eutelsat 36D / Express AMU1",
       "channelCount": 3,
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Eutelsat 36E",
@@ -83015,13 +83035,13 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-transponder-only",
       "satellite": "Eutelsat 36D / Express AMU1",
       "channelCount": 3,
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Eutelsat 36E",
@@ -83114,13 +83134,13 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-transponder-only",
       "satellite": "Eutelsat 36D / Express AMU1",
       "channelCount": 2,
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Eutelsat 36E",
@@ -83343,13 +83363,13 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-transponder-only",
       "satellite": "Eutelsat 36D / Express AMU1",
       "channelCount": 2,
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Eutelsat 36E",
@@ -83409,13 +83429,13 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-transponder-only",
       "satellite": "Eutelsat 36D / Express AMU1",
       "channelCount": 2,
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Eutelsat 36E",
@@ -83443,13 +83463,13 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-transponder-only",
       "satellite": "Eutelsat 36D / Express AMU1",
       "channelCount": 2,
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Eutelsat 36E",
@@ -83525,7 +83545,7 @@
       "satelliteIdentityKey": "eutelsat 36e|36e|eutelsat 36d / express amu1",
       "satelliteMetaVersion": "satellite-orbital-structure-2026-05-28-v5",
       "satelliteMetaPolicy": "واجهة المستخدم تعرض القمر/المدار ببساطة، لكن الدمج الداخلي يستخدم المدار + اسم القمر الفعلي حتى لا تختلط أقمار متعددة على نفس المدار.",
-      "channel": "NTV Plus، Humor FM، Radio Dlya Dvoih، Radio Romantika، Avtoradio Moskva، Radio Vanya، NRJ Russia، DFM، Russkoe Radio، Hit FM (Russia)، Maximum 103.7 FM، Business FM، Militseyskaya Volna، Comedy Radio، Radio Komsomolskaya Pravda، Relax FM، Echo Moskva، Radio Mir + 51 قناة أخرى",
+      "channel": "NTV Plus، Humor FM، Radio Dlya Dvoih، Radio Romantika، Avtoradio Moskva، Radio Vanya، NRJ Russia، DFM، Russkoe Radio، Hit FM (Russia)، Maximum 103.7 FM، Business FM، Militseyskaya Volna، Comedy Radio، Radio Komsomolskaya Pravda، Relax FM، Echo Moskva، Radio Mir + 52 قناة أخرى",
       "channels": [
         "NTV Plus",
         "Humor FM",
@@ -83595,7 +83615,8 @@
         "47 قناة أخرى",
         "48 قناة أخرى",
         "49 قناة أخرى",
-        "50 قناة أخرى"
+        "50 قناة أخرى",
+        "51 قناة أخرى"
       ],
       "frequency": "11900",
       "pol": "R",
@@ -83609,13 +83630,13 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-transponder-only",
       "satellite": "Eutelsat 36D / Express AMU1",
-      "channelCount": 69,
+      "channelCount": 70,
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Eutelsat 36E",
@@ -83675,13 +83696,13 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-transponder-only",
       "satellite": "Eutelsat 36D / Express AMU1",
       "channelCount": 2,
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Eutelsat 36E",
@@ -83774,13 +83795,13 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-transponder-only",
       "satellite": "Eutelsat 36D / Express AMU1",
       "channelCount": 2,
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Eutelsat 36E",
@@ -83873,13 +83894,13 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-transponder-only",
       "satellite": "Eutelsat 36D / Express AMU1",
       "channelCount": 2,
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Eutelsat 36E",
@@ -83939,13 +83960,13 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-transponder-only",
       "satellite": "Eutelsat 36D / Express AMU1",
       "channelCount": 2,
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Eutelsat 36E",
@@ -84008,13 +84029,13 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-transponder-only",
       "satellite": "Eutelsat 36D / Express AMU1",
       "channelCount": 5,
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Eutelsat 36E",
@@ -84108,13 +84129,13 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-transponder-only",
       "satellite": "Eutelsat 36D / Express AMU1",
       "channelCount": 3,
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Eutelsat 36E",
@@ -84176,13 +84197,13 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-transponder-only",
       "satellite": "Eutelsat 36D / Express AMU1",
       "channelCount": 3,
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Eutelsat 36E",
@@ -84242,13 +84263,13 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-transponder-only",
       "satellite": "Eutelsat 36D / Express AMU1",
       "channelCount": 2,
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Eutelsat 36E",
@@ -84310,13 +84331,13 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-transponder-only",
       "satellite": "Eutelsat 36D / Express AMU1",
       "channelCount": 3,
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Eutelsat 36E",
@@ -84409,13 +84430,13 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-transponder-only",
       "satellite": "Eutelsat 36D / Express AMU1",
       "channelCount": 2,
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Eutelsat 36E",
@@ -84508,13 +84529,13 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-transponder-only",
       "satellite": "Eutelsat 36D / Express AMU1",
       "channelCount": 2,
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Eutelsat 36E",
@@ -84869,13 +84890,13 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-transponder-only",
       "satellite": "Eutelsat 36D / Express AMU1",
       "channelCount": 1,
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Eutelsat 36E",
@@ -85361,13 +85382,13 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-transponder-only",
       "satellite": "Eutelsat 36D / Express AMU1",
       "channelCount": 2,
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Eutelsat 36E",
@@ -89875,7 +89896,7 @@
       "sourceUrl": "https://www.lyngsat.com/Eutelsat-9B-and-Ka-Sat-9A.html",
       "officialSourceUrl": "https://www.lyngsat.com/Eutelsat-9B-and-Ka-Sat-9A.html",
       "verifiedOn": "2026-05-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "2026-05-28",
       "frequencyToleranceMHz": 5,
       "sourceLastUpdated": "LyngSat Eutelsat 9B / Ka-Sat 9A checked 2026-05-26",
@@ -90010,7 +90031,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satellite": "Eutelsat 9B",
@@ -90148,7 +90169,7 @@
       "sourceUrl": "https://www.lyngsat.com/Eutelsat-9B-and-Ka-Sat-9A.html",
       "officialSourceUrl": "https://www.lyngsat.com/Eutelsat-9B-and-Ka-Sat-9A.html",
       "verifiedOn": "2026-05-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "2026-05-28",
       "frequencyToleranceMHz": 5,
       "sourceLastUpdated": "LyngSat Eutelsat 9B checked",
@@ -90239,12 +90260,12 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satellite": "Eutelsat 9B",
       "orbit": "9E",
-      "channel": "RTL Television، Sat.1، ProSieben، Kabel Eins، VOX، Trace Sports International HD، Trace Urban International HD، RTB Part-time، RTI La Première، Télé Sahel، JimJam EMEA، JimJam PE، RAI Africa، BTV (Bénin) Daytime، EBS HD، EBS+ HD، EBS، HD + 61 قناة أخرى",
+      "channel": "RTL Television، Sat.1، ProSieben، Kabel Eins، VOX، Trace Sports International HD، Trace Urban International HD، RTB Part-time، RTI La Première، Télé Sahel، JimJam EMEA، JimJam PE، RAI Africa، BTV (Bénin) Daytime، EBS HD، EBS+ HD، EBS، HD + 62 قناة أخرى",
       "frequency": "11900",
       "pol": "H",
       "sr": "27500",
@@ -90333,13 +90354,14 @@
         "57 قناة أخرى",
         "58 قناة أخرى",
         "59 قناة أخرى",
-        "60 قناة أخرى"
+        "60 قناة أخرى",
+        "61 قناة أخرى"
       ],
-      "channelCount": 79,
+      "channelCount": 80,
       "sourceUrl": "https://www.lyngsat.com/Eutelsat-9B-and-Ka-Sat-9A.html",
       "officialSourceUrl": "https://www.lyngsat.com/Eutelsat-9B-and-Ka-Sat-9A.html",
       "verifiedOn": "2026-05-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "2026-05-28",
       "frequencyToleranceMHz": 5,
       "sourceLastUpdated": "LyngSat Eutelsat 9B checked",
@@ -90432,7 +90454,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satellite": "Eutelsat 9B",
@@ -90577,7 +90599,7 @@
       "sourceUrl": "https://www.lyngsat.com/Eutelsat-9B-and-Ka-Sat-9A.html",
       "officialSourceUrl": "https://www.lyngsat.com/Eutelsat-9B-and-Ka-Sat-9A.html",
       "verifiedOn": "2026-05-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "2026-05-28",
       "frequencyToleranceMHz": 5,
       "sourceLastUpdated": "LyngSat Eutelsat 9B checked",
@@ -90654,12 +90676,12 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satellite": "Eutelsat 9B",
       "orbit": "9E",
-      "channel": "Nova Sports 1، Cosmote Sport 4، Nova Sports 2، Mad TV، Kontra، Mad Vibes HD، Magenta Sport 6، Kanali Voulis HD، Nova Sports HD، 4E Hellas Orthodox، NFL International، ANT 1، Magenta Sport 4، One Channel HD، NatGeo Wild HD، Nova Sports 2 HD، Fashion TV، Baby TV + 37 قناة أخرى",
+      "channel": "Nova Sports 1، Cosmote Sport 4، Nova Sports 2، Mad TV، Kontra، Mad Vibes HD، Magenta Sport 6، Kanali Voulis HD، Nova Sports HD، 4E Hellas Orthodox، NFL International، ANT 1، Magenta Sport 4، One Channel HD، NatGeo Wild HD، Nova Sports 2 HD، Fashion TV، Baby TV + 38 قناة أخرى",
       "frequency": "12054",
       "pol": "H",
       "sr": "27500",
@@ -90724,12 +90746,13 @@
         "33 قناة أخرى",
         "34 قناة أخرى",
         "35 قناة أخرى",
-        "36 قناة أخرى"
+        "36 قناة أخرى",
+        "37 قناة أخرى"
       ],
-      "channelCount": 55,
+      "channelCount": 56,
       "sourceUrl": "https://www.lyngsat.com/packages/Cosmote-TV_sid.html",
       "verifiedOn": "2026-05-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "sourceLastUpdated": "LyngSat Cosmote TV reference",
       "sourceAuditUrl": "https://www.lyngsat.com/packages/Cosmote-TV_sid.html",
       "updatePolicy": "daily-refreshed-official",
@@ -90829,7 +90852,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satellite": "Eutelsat 9B",
@@ -91157,7 +91180,7 @@
       "channelCount": 11,
       "sourceUrl": "https://www.lyngsat.com/tvchannels/de/RTL-Deutschland.html",
       "verifiedOn": "2026-05-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "sourceLastUpdated": "LyngSat RTL Deutschland / Eutelsat 9B reference",
       "sourceAuditUrl": "https://www.lyngsat.com/tvchannels/de/RTL-Deutschland.html",
       "updatePolicy": "daily-refreshed-official",
@@ -91228,12 +91251,12 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satellite": "Eutelsat 9B",
       "orbit": "9E",
-      "channel": "Cosmote TV، Duck TV SD، Alpha TV، Panathinaikos Super League Pass، Sirina TV HD، Novasports2 League HD، Magenta Cinema 1، Duck TV، Novasports Premier League HD، Novasports News HD، ERT 1 HD، Open Beyond HD، Hustler HD، Dorcel TV، Vixen HD، ENA Channel، Blue Hustler، Magenta Sport 1 + 40 قناة أخرى",
+      "channel": "Cosmote TV، Duck TV SD، Alpha TV، Panathinaikos Super League Pass، Sirina TV HD، Novasports2 League HD، Magenta Cinema 1، Duck TV، Novasports Premier League HD، Novasports News HD، ERT 1 HD، Open Beyond HD، Hustler HD، Dorcel TV، Vixen HD، ENA Channel، Blue Hustler، Magenta Sport 1 + 41 قناة أخرى",
       "frequency": "12284",
       "pol": "H",
       "sr": "27500",
@@ -91301,12 +91324,13 @@
         "36 قناة أخرى",
         "37 قناة أخرى",
         "38 قناة أخرى",
-        "39 قناة أخرى"
+        "39 قناة أخرى",
+        "40 قناة أخرى"
       ],
-      "channelCount": 58,
+      "channelCount": 59,
       "sourceUrl": "https://www.lyngsat.com/Eutelsat-9B-and-Ka-Sat-9A.html",
       "verifiedOn": "2026-05-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "sourceLastUpdated": "LyngSat Eutelsat 9B / Ka-Sat 9A reference",
       "sourceAuditUrl": "https://www.lyngsat.com/Eutelsat-9B-and-Ka-Sat-9A.html",
       "updatePolicy": "daily-refreshed-official",
@@ -91382,12 +91406,12 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satellite": "Eutelsat 9B",
       "orbit": "9E",
-      "channel": "Top Calcio 24، Motori TV، Canale 21، Televomero، Tele A، Kiss Kiss Napoli TV، Teleclubitalia، StileTV، Canale Italia، VideoGruppo، Sesta Rete، Telecupole، Primantenna، Canale Italia Piemonte، Telecity Piemonte، Valenza TV، Rete Sette، GRP TV + 84 قناة أخرى",
+      "channel": "Top Calcio 24، Motori TV، Canale 21، Televomero، Tele A، Kiss Kiss Napoli TV، Teleclubitalia، StileTV، Canale Italia، VideoGruppo، Sesta Rete، Telecupole، Primantenna، Canale Italia Piemonte، Telecity Piemonte، Valenza TV، Rete Sette، GRP TV + 85 قناة أخرى",
       "frequency": "12303",
       "pol": "V",
       "sr": "31400",
@@ -91499,12 +91523,13 @@
         "80 قناة أخرى",
         "81 قناة أخرى",
         "82 قناة أخرى",
-        "83 قناة أخرى"
+        "83 قناة أخرى",
+        "84 قناة أخرى"
       ],
-      "channelCount": 102,
+      "channelCount": 103,
       "sourceUrl": "https://www.lyngsat.com/Eutelsat-9B-and-Ka-Sat-9A.html",
       "verifiedOn": "2026-05-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "sourceLastUpdated": "LyngSat Eutelsat 9B / Ka-Sat 9A reference",
       "sourceAuditUrl": "https://www.lyngsat.com/Eutelsat-9B-and-Ka-Sat-9A.html",
       "updatePolicy": "daily-refreshed-official",
@@ -91616,7 +91641,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Eutelsat 9E",
@@ -91882,13 +91907,13 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-transponder-only",
       "satellite": "Eutelsat 9B / Ka-Sat 9A",
       "channelCount": 10,
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Eutelsat 9E",
@@ -92048,13 +92073,13 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-transponder-only",
       "satellite": "Eutelsat 9B / Ka-Sat 9A",
       "channelCount": 4,
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Eutelsat 9E",
@@ -92213,13 +92238,13 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-transponder-only",
       "satellite": "Eutelsat 9B / Ka-Sat 9A",
       "channelCount": 1,
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Eutelsat 9E",
@@ -93706,13 +93731,13 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-transponder-only",
       "satellite": "Eutelsat 9B / Ka-Sat 9A",
       "channelCount": 2,
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Eutelsat 9E",
@@ -93987,7 +94012,7 @@
       "satelliteIdentityKey": "eutelsat 9e|9e|eutelsat 9b / ka-sat 9a",
       "satelliteMetaVersion": "satellite-orbital-structure-2026-05-28-v5",
       "satelliteMetaPolicy": "واجهة المستخدم تعرض القمر/المدار ببساطة، لكن الدمج الداخلي يستخدم المدار + اسم القمر الفعلي حتى لا تختلط أقمار متعددة على نفس المدار.",
-      "channel": "eng، Mediaset، Rete 4، Canale 5، Italia 1، La 5، Iris، Test، Persidera، Quadrifoglio TV 230، Canale 162، Juwelo Italia، Channel 24 (Italy)، Inlinea، Rete Italia، La 4 Italia، Gold TV Italia (Italy)، Linea Gem + 60 قناة أخرى",
+      "channel": "eng، Mediaset، Rete 4، Canale 5، Italia 1، La 5، Iris، Test، Persidera، Quadrifoglio TV 230، Canale 162، Juwelo Italia، Channel 24 (Italy)، Inlinea، Rete Italia، La 4 Italia، Gold TV Italia (Italy)، Linea Gem + 61 قناة أخرى",
       "channels": [
         "eng",
         "Mediaset",
@@ -94066,7 +94091,8 @@
         "56 قناة أخرى",
         "57 قناة أخرى",
         "58 قناة أخرى",
-        "59 قناة أخرى"
+        "59 قناة أخرى",
+        "60 قناة أخرى"
       ],
       "frequency": "12188",
       "pol": "V",
@@ -94080,13 +94106,13 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-transponder-only",
       "satellite": "Eutelsat 9B / Ka-Sat 9A",
-      "channelCount": 78,
+      "channelCount": 79,
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Eutelsat 9E",
@@ -94193,13 +94219,13 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-transponder-only",
       "satellite": "Eutelsat 9B / Ka-Sat 9A",
       "channelCount": 16,
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Eutelsat 9E",
@@ -94633,13 +94659,13 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-transponder-only",
       "satellite": "Eutelsat 9B / Ka-Sat 9A",
       "channelCount": 18,
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Eutelsat 9E",
@@ -94731,13 +94757,13 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-transponder-only",
       "satellite": "Eutelsat 9B / Ka-Sat 9A",
       "channelCount": 1,
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Eutelsat 9E",
@@ -95024,13 +95050,13 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-transponder-only",
       "satellite": "Eutelsat 9B / Ka-Sat 9A",
       "channelCount": 2,
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Eutelsat 9E",
@@ -95252,13 +95278,13 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-transponder-only",
       "satellite": "Eutelsat 9B / Ka-Sat 9A",
       "channelCount": 2,
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Eutelsat 9E",
@@ -95589,13 +95615,13 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-transponder-only",
       "satellite": "Eutelsat 9B / Ka-Sat 9A",
       "channelCount": 15,
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Eutelsat 9E",
@@ -95655,13 +95681,13 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-transponder-only",
       "satellite": "Eutelsat 9B / Ka-Sat 9A",
       "channelCount": 2,
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Eutelsat 9E",
@@ -96058,12 +96084,12 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-dthsat-flexible-table",
       "satellite": "Eutelsat 9B / Ka-Sat 9A",
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Hellas Sat",
@@ -96092,12 +96118,12 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-dthsat-flexible-table",
       "satellite": "Eutelsat 9B / Ka-Sat 9A",
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Hellas Sat",
@@ -96126,12 +96152,12 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-dthsat-flexible-table",
       "satellite": "Eutelsat 9B / Ka-Sat 9A",
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Hellas Sat",
@@ -96160,12 +96186,12 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-dthsat-flexible-table",
       "satellite": "Eutelsat 9B / Ka-Sat 9A",
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Hellas Sat",
@@ -100225,13 +100251,13 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-transponder-only",
       "satellite": "Eutelsat 9B / Ka-Sat 9A",
       "channelCount": 2,
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Hellas Sat",
@@ -100355,13 +100381,13 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-transponder-only",
       "satellite": "Eutelsat 9B / Ka-Sat 9A",
       "channelCount": 2,
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Hellas Sat",
@@ -100752,13 +100778,13 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-transponder-only",
       "satellite": "Eutelsat 9B / Ka-Sat 9A",
       "channelCount": 7,
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Hellas Sat",
@@ -101153,13 +101179,13 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-transponder-only",
       "satellite": "Eutelsat 9B / Ka-Sat 9A",
       "channelCount": 8,
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Hellas Sat",
@@ -101253,13 +101279,13 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-transponder-only",
       "satellite": "Eutelsat 9B / Ka-Sat 9A",
       "channelCount": 2,
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Hellas Sat",
@@ -101512,13 +101538,13 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-transponder-only",
       "satellite": "Eutelsat 9B / Ka-Sat 9A",
       "channelCount": 2,
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Hellas Sat",
@@ -102366,13 +102392,13 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-transponder-only",
       "satellite": "Eutelsat 9B / Ka-Sat 9A",
       "channelCount": 10,
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Hellas Sat",
@@ -103792,13 +103818,13 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-transponder-only",
       "satellite": "Eutelsat 9B / Ka-Sat 9A",
       "channelCount": 2,
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Hellas Sat",
@@ -105626,7 +105652,7 @@
     {
       "satellite": "Hellas Sat 3",
       "orbit": "39E",
-      "channel": "bTV Cinema، Diema، Nova Sport، Eurosport Bulgaria، Eurosport 1 HD، BNT 1 HD، EKids، Ring BG HD، bTV Action HD، Filmbox+ Emotion Bulgaria، Filmbox، Emotion Bulgaria، National Geographic HD East Europe، Diema Sport 3 HD، Planeta HD، BTV HD Bulgaria، NatGeo Wild HD، Nova HD Bulgaria + 50 قناة أخرى",
+      "channel": "bTV Cinema، Diema، Nova Sport، Eurosport Bulgaria، Eurosport 1 HD، BNT 1 HD، EKids، Ring BG HD، bTV Action HD، Filmbox+ Emotion Bulgaria، Filmbox، Emotion Bulgaria، National Geographic HD East Europe، Diema Sport 3 HD، Planeta HD، BTV HD Bulgaria، NatGeo Wild HD، Nova HD Bulgaria + 51 قناة أخرى",
       "frequency": "12463",
       "pol": "H",
       "sr": "30000",
@@ -105704,13 +105730,14 @@
         "46 قناة أخرى",
         "47 قناة أخرى",
         "48 قناة أخرى",
-        "49 قناة أخرى"
+        "49 قناة أخرى",
+        "50 قناة أخرى"
       ],
-      "channelCount": 68,
+      "channelCount": 69,
       "sourceUrl": "https://www.lyngsat.com/Hellas-Sat-3-4.html",
       "officialSourceUrl": "https://www.lyngsat.com/Hellas-Sat-3-4.html",
       "verifiedOn": "2026-05-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "2026-05-28",
       "frequencyToleranceMHz": 5,
       "sourceLastUpdated": "LyngSat Hellas Sat 3/4 checked 2026-05-26",
@@ -105815,7 +105842,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satellite": "Hellas Sat 3/4",
@@ -105963,7 +105990,7 @@
       "channelCount": 2,
       "sourceUrl": "https://www.lyngsat.com/Hellas-Sat-3-4.html",
       "verifiedOn": "2026-05-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "sourceLastUpdated": "LyngSat Hellas Sat 3/4 last updated 2026-05-26",
       "sourceAuditUrl": "https://www.lyngsat.com/Hellas-Sat-3-4.html",
       "updatePolicy": "daily-refreshed-official",
@@ -106010,7 +106037,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satellite": "Hellas Sat 3/4",
@@ -106176,7 +106203,7 @@
       "channelCount": 3,
       "sourceUrl": "https://www.lyngsat.com/Hellas-Sat-3-4.html",
       "verifiedOn": "2026-05-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "sourceLastUpdated": "LyngSat Hellas Sat 3/4 last updated 2026-05-26",
       "sourceAuditUrl": "https://www.lyngsat.com/Hellas-Sat-3-4.html",
       "updatePolicy": "daily-refreshed-official",
@@ -106240,7 +106267,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satellite": "Hellas Sat 3/4",
@@ -106749,7 +106776,7 @@
       "channelCount": 10,
       "sourceUrl": "https://www.lyngsat.com/Hellas-Sat-4.html",
       "verifiedOn": "2026-05-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "sourceLastUpdated": "LyngSat Hellas Sat 4 reference",
       "sourceAuditUrl": "https://www.lyngsat.com/Hellas-Sat-4.html",
       "updatePolicy": "daily-refreshed-official",
@@ -106840,7 +106867,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satellite": "Hot Bird 13F/13G",
@@ -107179,7 +107206,7 @@
       "sourceAuditUrl": "https://en.kingofsat.net/pos-13.0E",
       "officialSourceUrl": "",
       "verifiedOn": "2026-05-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "28/05/2026",
       "sourceLastUpdated": "KingOfSat Hot Bird 13F/13G 2026-05-26/27; LyngSat Hotbird 13F/13G 2026-05-26",
       "updatePolicy": "daily-refreshed-official",
@@ -107340,7 +107367,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Hot Bird",
@@ -109530,7 +109557,7 @@
     {
       "satellite": "Hot Bird 13F/13G",
       "orbit": "13E",
-      "channel": "Al Maghribia، Al Aoula، Athaqafia HD، Assadissa، 2M Monde، Arryadia HD، Tamazight HD، Laayoune TV، Al Aoula Inter، 2M TV، Idaa al Watania، Radio Agadir، Radio Casablanca، 1 قناة أخرى، Name، Al Aoula Laayoune، Al Aoula Inter HD، Radio Nationale + 56 قناة أخرى",
+      "channel": "Al Maghribia، Al Aoula، Athaqafia HD، Assadissa، 2M Monde، Arryadia HD، Tamazight HD، Laayoune TV، Al Aoula Inter، 2M TV، Idaa al Watania، Radio Agadir، Radio Casablanca، 1 قناة أخرى، Name، Al Aoula Laayoune، Al Aoula Inter HD، Radio Nationale + 57 قناة أخرى",
       "frequency": "10873",
       "pol": "V",
       "sr": "27500",
@@ -109614,15 +109641,16 @@
         "52 قناة أخرى",
         "53 قناة أخرى",
         "54 قناة أخرى",
-        "55 قناة أخرى"
+        "55 قناة أخرى",
+        "56 قناة أخرى"
       ],
-      "channelCount": 74,
+      "channelCount": 75,
       "package": "SNRT Morocco",
       "sourceUrl": "https://en.kingofsat.net/pos-13.0E",
       "sourceAuditUrl": "https://en.kingofsat.net/pos-13.0E",
       "officialSourceUrl": "",
       "verifiedOn": "2026-05-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "28/05/2026",
       "sourceLastUpdated": "KingOfSat Hot Bird 13F/13G 2026-05-26/27; LyngSat Hotbird 13F/13G 2026-05-26",
       "updatePolicy": "daily-refreshed-official",
@@ -109837,7 +109865,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Hot Bird",
@@ -110363,7 +110391,7 @@
       "sourceUrl": "https://www.lyngsat.com/Hotbird-13F-13G.html",
       "officialSourceUrl": "https://www.eutelsat.com/satellite-network/GEO-fleet/eutelsat-13-east",
       "verifiedOn": "2026-05-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "2026-05-28",
       "frequencyToleranceMHz": 5,
       "sourceLastUpdated": "LyngSat Hotbird last updated 2026-05-26; SatBeams transponder chart checked 2026-05-28",
@@ -110612,7 +110640,7 @@
       "satelliteMetaPolicy": "واجهة المستخدم تعرض القمر/المدار ببساطة، لكن الدمج الداخلي يستخدم المدار + اسم القمر الفعلي حتى لا تختلط أقمار متعددة على نفس المدار.",
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Hot Bird",
@@ -110724,7 +110752,7 @@
       "sourceUrl": "https://www.lyngsat.com/Hotbird-13F-13G.html",
       "officialSourceUrl": "https://www.eutelsat.com/satellite-network/GEO-fleet/eutelsat-13-east",
       "verifiedOn": "2026-05-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "2026-05-28",
       "frequencyToleranceMHz": 5,
       "sourceLastUpdated": "LyngSat Hotbird last updated 2026-05-26; SatBeams transponder chart checked 2026-05-28",
@@ -111310,7 +111338,7 @@
       "satelliteMetaPolicy": "واجهة المستخدم تعرض القمر/المدار ببساطة، لكن الدمج الداخلي يستخدم المدار + اسم القمر الفعلي حتى لا تختلط أقمار متعددة على نفس المدار.",
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Hot Bird",
@@ -111413,7 +111441,7 @@
       "sourceAuditUrl": "https://en.kingofsat.net/pos-13.0E",
       "officialSourceUrl": "",
       "verifiedOn": "2026-05-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "28/05/2026",
       "sourceLastUpdated": "KingOfSat Hot Bird 13F/13G 2026-05-26/27; LyngSat Hotbird 13F/13G 2026-05-26",
       "updatePolicy": "daily-refreshed-official",
@@ -111590,7 +111618,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Hot Bird",
@@ -111723,7 +111751,7 @@
       "sourceAuditUrl": "https://en.kingofsat.net/pos-13.0E",
       "officialSourceUrl": "",
       "verifiedOn": "2026-05-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "28/05/2026",
       "sourceLastUpdated": "KingOfSat Hot Bird 13F/13G 2026-05-26/27; LyngSat Hotbird 13F/13G 2026-05-26",
       "updatePolicy": "daily-refreshed-official",
@@ -111880,7 +111908,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Hot Bird",
@@ -111950,7 +111978,7 @@
     {
       "satellite": "Hot Bird 13F/13G",
       "orbit": "13E",
-      "channel": "3/4، Freq، Globecast، TV 5 Coran، TV 4 Amazigh، TNT International Europe، 112 Ukraïna، 2M Monde، CGTN، STS International، RTR Planeta، Boutique TV Deutschland، Rossiya 24، NTV Mir، Ganj e Hozour TV، 8 Kanal International، Radio Sahel، Chaîne 3 + 36 قناة أخرى",
+      "channel": "3/4، Freq، Globecast، TV 5 Coran، TV 4 Amazigh، TNT International Europe، 112 Ukraïna، 2M Monde، CGTN، STS International، RTR Planeta، Boutique TV Deutschland، Rossiya 24، NTV Mir، Ganj e Hozour TV، 8 Kanal International، Radio Sahel، Chaîne 3 + 37 قناة أخرى",
       "frequency": "11034",
       "pol": "V",
       "sr": "27500",
@@ -112014,15 +112042,16 @@
         "32 قناة أخرى",
         "33 قناة أخرى",
         "34 قناة أخرى",
-        "35 قناة أخرى"
+        "35 قناة أخرى",
+        "36 قناة أخرى"
       ],
-      "channelCount": 54,
+      "channelCount": 55,
       "package": "Globecast",
       "sourceUrl": "https://en.kingofsat.net/pos-13.0E",
       "sourceAuditUrl": "https://en.kingofsat.net/pos-13.0E",
       "officialSourceUrl": "",
       "verifiedOn": "2026-05-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "28/05/2026",
       "sourceLastUpdated": "KingOfSat Hot Bird 13F/13G 2026-05-26/27; LyngSat Hotbird 13F/13G 2026-05-26",
       "updatePolicy": "daily-refreshed-official",
@@ -112169,7 +112198,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Hot Bird",
@@ -114884,7 +114913,7 @@
       "sourceAuditUrl": "https://en.kingofsat.net/pos-13.0E",
       "officialSourceUrl": "",
       "verifiedOn": "2026-05-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "28/05/2026",
       "sourceLastUpdated": "KingOfSat Hot Bird 13F/13G 2026-05-26/27; LyngSat Hotbird 13F/13G 2026-05-26",
       "updatePolicy": "daily-refreshed-official",
@@ -115004,7 +115033,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Hot Bird",
@@ -115135,7 +115164,7 @@
       "sourceAuditUrl": "https://en.kingofsat.net/pos-13.0E",
       "officialSourceUrl": "",
       "verifiedOn": "2026-05-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "28/05/2026",
       "sourceLastUpdated": "KingOfSat Hot Bird 13F/13G 2026-05-26/27; LyngSat Hotbird 13F/13G 2026-05-26",
       "updatePolicy": "daily-refreshed-official",
@@ -115217,7 +115246,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Hot Bird",
@@ -116252,7 +116281,7 @@
       "sourceAuditUrl": "https://en.kingofsat.net/pos-13.0E",
       "officialSourceUrl": "",
       "verifiedOn": "2026-05-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "28/05/2026",
       "sourceLastUpdated": "KingOfSat Hot Bird 13F/13G 2026-05-26/27; LyngSat Hotbird 13F/13G 2026-05-26",
       "updatePolicy": "daily-refreshed-official",
@@ -116392,7 +116421,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Hot Bird",
@@ -116598,7 +116627,7 @@
       "sourceAuditUrl": "https://en.kingofsat.net/pos-13.0E",
       "officialSourceUrl": "",
       "verifiedOn": "2026-05-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "28/05/2026",
       "sourceLastUpdated": "KingOfSat Hot Bird 13F/13G 2026-05-26/27; LyngSat Hotbird 13F/13G 2026-05-26",
       "updatePolicy": "daily-refreshed-official",
@@ -116779,7 +116808,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Hot Bird",
@@ -118733,7 +118762,7 @@
       "sourceAuditUrl": "https://en.kingofsat.net/pos-13.0E",
       "officialSourceUrl": "",
       "verifiedOn": "2026-05-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "28/05/2026",
       "sourceLastUpdated": "KingOfSat Hot Bird 13F/13G 2026-05-26/27; LyngSat Hotbird 13F/13G 2026-05-26",
       "updatePolicy": "daily-refreshed-official",
@@ -118830,7 +118859,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Hot Bird",
@@ -119551,7 +119580,7 @@
       "sourceAuditUrl": "https://en.kingofsat.net/pos-13.0E",
       "officialSourceUrl": "",
       "verifiedOn": "2026-05-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "28/05/2026",
       "sourceLastUpdated": "KingOfSat Hot Bird 13F/13G 2026-05-26/27; LyngSat Hotbird 13F/13G 2026-05-26",
       "updatePolicy": "daily-refreshed-official",
@@ -119655,7 +119684,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Hot Bird",
@@ -119860,7 +119889,7 @@
     {
       "satellite": "Hot Bird 13F/13G",
       "orbit": "13E",
-      "channel": "ERT Cosmos، Vouli TV، Magenta Sport 3 League، Magenta Sport 1 League، Magenta Sport 2 League، ANT 1 HD، Magenta Sport 4 League، Mad Greekz، Mega HD، Kanali Voulis، Mak TV HD، Alpha TV HD، BNT 4، Love Radio، Εκκλησία της Ελλάδος، Skai Radio، Melodi Radio، VOICE OF GREECE + 57 قناة أخرى",
+      "channel": "ERT Cosmos، Vouli TV، Magenta Sport 3 League، Magenta Sport 1 League، Magenta Sport 2 League، ANT 1 HD، Magenta Sport 4 League، Mad Greekz، Mega HD، Kanali Voulis، Mak TV HD، Alpha TV HD، BNT 4، Love Radio، Εκκλησία της Ελλάδος، Skai Radio، Melodi Radio، VOICE OF GREECE + 58 قناة أخرى",
       "frequency": "11823",
       "pol": "H",
       "sr": "27500",
@@ -119945,15 +119974,16 @@
         "53 قناة أخرى",
         "54 قناة أخرى",
         "55 قناة أخرى",
-        "56 قناة أخرى"
+        "56 قناة أخرى",
+        "57 قناة أخرى"
       ],
-      "channelCount": 75,
+      "channelCount": 76,
       "package": "Nova Greece",
       "sourceUrl": "https://en.kingofsat.net/pos-13.0E",
       "sourceAuditUrl": "https://en.kingofsat.net/pos-13.0E",
       "officialSourceUrl": "",
       "verifiedOn": "2026-05-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "28/05/2026",
       "sourceLastUpdated": "KingOfSat Hot Bird 13F/13G 2026-05-26/27; LyngSat Hotbird 13F/13G 2026-05-26",
       "updatePolicy": "daily-refreshed-official",
@@ -120045,7 +120075,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Hot Bird",
@@ -120393,7 +120423,7 @@
     {
       "satellite": "Hot Bird 13F/13G",
       "orbit": "13E",
-      "channel": "BFM TV، CStar، Gulli، franceinfo:، Ushuaïa TV، Equidia، RTL9، AB1، Automoto، Animaux، TV Breizh، Crime District، Trek، 1 قناة أخرى، Ushuaia TV، RTL 9، AB 1، Automoto La Chaine + 46 قناة أخرى",
+      "channel": "BFM TV، CStar، Gulli، franceinfo:، Ushuaïa TV، Equidia، RTL9، AB1، Automoto، Animaux، TV Breizh، Crime District، Trek، 1 قناة أخرى، Ushuaia TV، RTL 9، AB 1، Automoto La Chaine + 47 قناة أخرى",
       "frequency": "11900",
       "pol": "H",
       "sr": "27500",
@@ -120467,15 +120497,16 @@
         "42 قناة أخرى",
         "43 قناة أخرى",
         "44 قناة أخرى",
-        "45 قناة أخرى"
+        "45 قناة أخرى",
+        "46 قناة أخرى"
       ],
-      "channelCount": 64,
+      "channelCount": 65,
       "package": "Bis / Eutelsat",
       "sourceUrl": "https://en.kingofsat.net/pos-13.0E",
       "sourceAuditUrl": "https://en.kingofsat.net/pos-13.0E",
       "officialSourceUrl": "",
       "verifiedOn": "2026-05-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "28/05/2026",
       "sourceLastUpdated": "KingOfSat Hot Bird 13F/13G 2026-05-26/27; LyngSat Hotbird 13F/13G 2026-05-26",
       "updatePolicy": "daily-refreshed-official",
@@ -120619,7 +120650,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Hot Bird",
@@ -120907,7 +120938,7 @@
       "sourceAuditUrl": "https://en.kingofsat.net/pos-13.0E",
       "officialSourceUrl": "",
       "verifiedOn": "2026-05-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "28/05/2026",
       "sourceLastUpdated": "KingOfSat Hot Bird 13F/13G 2026-05-26/27; LyngSat Hotbird 13F/13G 2026-05-26",
       "updatePolicy": "daily-refreshed-official",
@@ -120998,7 +121029,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Hot Bird",
@@ -121026,13 +121057,13 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-transponder-only",
       "satellite": "Hot Bird 13F/13G",
       "channelCount": 2,
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Hot Bird",
@@ -121133,7 +121164,7 @@
       "sourceAuditUrl": "https://en.kingofsat.net/pos-13.0E",
       "officialSourceUrl": "",
       "verifiedOn": "2026-05-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "28/05/2026",
       "sourceLastUpdated": "KingOfSat Hot Bird 13F/13G 2026-05-26/27; LyngSat Hotbird 13F/13G 2026-05-26",
       "updatePolicy": "daily-refreshed-official",
@@ -121232,7 +121263,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Hot Bird",
@@ -121325,7 +121356,7 @@
       "sourceAuditUrl": "https://en.kingofsat.net/pos-13.0E",
       "officialSourceUrl": "",
       "verifiedOn": "2026-05-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "28/05/2026",
       "sourceLastUpdated": "KingOfSat Hot Bird 13F/13G 2026-05-26/27; LyngSat Hotbird 13F/13G 2026-05-26",
       "updatePolicy": "daily-refreshed-official",
@@ -121457,7 +121488,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Hot Bird",
@@ -121583,13 +121614,13 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-transponder-only",
       "satellite": "Hot Bird 13F/13G",
       "channelCount": 2,
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Hot Bird",
@@ -121785,13 +121816,13 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-transponder-only",
       "satellite": "Hot Bird 13F/13G",
       "channelCount": 2,
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Hot Bird",
@@ -122354,7 +122385,7 @@
       "sourceAuditUrl": "https://en.kingofsat.net/pos-13.0E",
       "officialSourceUrl": "",
       "verifiedOn": "2026-05-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "28/05/2026",
       "sourceLastUpdated": "KingOfSat Hot Bird 13F/13G 2026-05-26/27; LyngSat Hotbird 13F/13G 2026-05-26",
       "updatePolicy": "daily-refreshed-official",
@@ -122566,7 +122597,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Hot Bird",
@@ -122923,7 +122954,7 @@
       "sourceAuditUrl": "https://en.kingofsat.net/pos-13.0E",
       "officialSourceUrl": "",
       "verifiedOn": "2026-05-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "28/05/2026",
       "sourceLastUpdated": "KingOfSat Hot Bird 13F/13G 2026-05-26/27; LyngSat Hotbird 13F/13G 2026-05-26",
       "updatePolicy": "daily-refreshed-official",
@@ -123067,7 +123098,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Hot Bird",
@@ -123616,7 +123647,7 @@
       "sourceAuditUrl": "https://en.kingofsat.net/pos-13.0E",
       "officialSourceUrl": "",
       "verifiedOn": "2026-05-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "28/05/2026",
       "sourceLastUpdated": "KingOfSat Hot Bird 13F/13G 2026-05-26/27; LyngSat Hotbird 13F/13G 2026-05-26",
       "updatePolicy": "daily-refreshed-official",
@@ -123776,7 +123807,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Hot Bird",
@@ -124241,7 +124272,7 @@
       "sourceAuditUrl": "https://en.kingofsat.net/pos-13.0E",
       "officialSourceUrl": "",
       "verifiedOn": "2026-05-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "28/05/2026",
       "sourceLastUpdated": "KingOfSat Hot Bird 13F/13G 2026-05-26/27; LyngSat Hotbird 13F/13G 2026-05-26",
       "updatePolicy": "daily-refreshed-official",
@@ -124433,7 +124464,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Hot Bird",
@@ -124505,7 +124536,7 @@
     {
       "satellite": "Hot Bird 13F/13G",
       "orbit": "13E",
-      "channel": "3/4، Freq، 5/6، Name، Ronahi TV، Jin TV، Orler TV، Kentron TV، Angel TV، Sterk TV HD، Cira TV، GO-TV، TBN Russia، The Kingdom Sat، Anewz، TBN Europe(Trinity Broadcasting Network)، Euronews English، Euronews Italian + 57 قناة أخرى",
+      "channel": "3/4، Freq، 5/6، Name، Ronahi TV، Jin TV، Orler TV، Kentron TV، Angel TV، Sterk TV HD، Cira TV، GO-TV، TBN Russia، The Kingdom Sat، Anewz، TBN Europe(Trinity Broadcasting Network)، Euronews English، Euronews Italian + 58 قناة أخرى",
       "frequency": "12520",
       "pol": "V",
       "sr": "27500",
@@ -124590,15 +124621,16 @@
         "53 قناة أخرى",
         "54 قناة أخرى",
         "55 قناة أخرى",
-        "56 قناة أخرى"
+        "56 قناة أخرى",
+        "57 قناة أخرى"
       ],
-      "channelCount": 75,
+      "channelCount": 76,
       "package": "STN / iKOMG",
       "sourceUrl": "https://en.kingofsat.net/pos-13.0E",
       "sourceAuditUrl": "https://en.kingofsat.net/pos-13.0E",
       "officialSourceUrl": "",
       "verifiedOn": "2026-05-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "28/05/2026",
       "sourceLastUpdated": "KingOfSat Hot Bird 13F/13G 2026-05-26/27; LyngSat Hotbird 13F/13G 2026-05-26",
       "updatePolicy": "daily-refreshed-official",
@@ -124762,7 +124794,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Hot Bird",
@@ -125253,7 +125285,7 @@
       "sourceAuditUrl": "https://en.kingofsat.net/pos-13.0E",
       "officialSourceUrl": "",
       "verifiedOn": "2026-05-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "28/05/2026",
       "sourceLastUpdated": "KingOfSat Hot Bird 13F/13G 2026-05-26/27; LyngSat Hotbird 13F/13G 2026-05-26",
       "updatePolicy": "daily-refreshed-official",
@@ -125506,7 +125538,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Hot Bird",
@@ -126323,7 +126355,7 @@
     {
       "satellite": "Hot Bird 13F/13G",
       "orbit": "13E",
-      "channel": "Travel Channel، BNT 1، Dizi TV، Nickelodeon، DW-TV، HBO Bulgaria، Name، Diema، Diema Family، Kino Nova، Balkanika، Investigation Discovery Europe، BNT 2، Fantazzy TV، Viasat Explore Time sharing، Viasat History، Epic Drama، Gametoon HD + 68 قناة أخرى",
+      "channel": "Travel Channel، BNT 1، Dizi TV، Nickelodeon، DW-TV، HBO Bulgaria، Name، Diema، Diema Family، Kino Nova، Balkanika، Investigation Discovery Europe، BNT 2، Fantazzy TV، Viasat Explore Time sharing، Viasat History، Epic Drama، Gametoon HD + 69 قناة أخرى",
       "frequency": "12616",
       "pol": "H",
       "sr": "30000",
@@ -126419,15 +126451,16 @@
         "64 قناة أخرى",
         "65 قناة أخرى",
         "66 قناة أخرى",
-        "67 قناة أخرى"
+        "67 قناة أخرى",
+        "68 قناة أخرى"
       ],
-      "channelCount": 86,
+      "channelCount": 87,
       "package": "Vivacom",
       "sourceUrl": "https://en.kingofsat.net/pos-13.0E",
       "sourceAuditUrl": "https://en.kingofsat.net/pos-13.0E",
       "officialSourceUrl": "",
       "verifiedOn": "2026-05-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "28/05/2026",
       "sourceLastUpdated": "KingOfSat Hot Bird 13F/13G 2026-05-26/27; LyngSat Hotbird 13F/13G 2026-05-26",
       "updatePolicy": "daily-refreshed-official",
@@ -126535,7 +126568,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Hot Bird",
@@ -126605,7 +126638,7 @@
     {
       "satellite": "Hot Bird 13F/13G",
       "orbit": "13E",
-      "channel": "bTV، Nova TV Bulgaria، bTV Comedy، bTV Cinema، Nova HD، City TV، Ring BG، Star Life، Star Crime، 24 Kitchen، BTV Bulgaria، Nova TV، BTV Cinema، Nova HD Bulgaria، bTV Story، bTV Action، Star Life Bulgaria، Star Crime Bulgaria + 171 قناة أخرى",
+      "channel": "bTV، Nova TV Bulgaria، bTV Comedy، bTV Cinema، Nova HD، City TV، Ring BG، Star Life، Star Crime، 24 Kitchen، BTV Bulgaria، Nova TV، BTV Cinema، Nova HD Bulgaria، bTV Story، bTV Action، Star Life Bulgaria، Star Crime Bulgaria + 172 قناة أخرى",
       "frequency": "12635",
       "pol": "V",
       "sr": "30000",
@@ -126804,15 +126837,16 @@
         "167 قناة أخرى",
         "168 قناة أخرى",
         "169 قناة أخرى",
-        "170 قناة أخرى"
+        "170 قناة أخرى",
+        "171 قناة أخرى"
       ],
-      "channelCount": 189,
+      "channelCount": 190,
       "package": "Vivacom",
       "sourceUrl": "https://en.kingofsat.net/pos-13.0E",
       "sourceAuditUrl": "https://en.kingofsat.net/pos-13.0E",
       "officialSourceUrl": "",
       "verifiedOn": "2026-05-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "28/05/2026",
       "sourceLastUpdated": "KingOfSat Hot Bird 13F/13G 2026-05-26/27; LyngSat Hotbird 13F/13G 2026-05-26",
       "updatePolicy": "daily-refreshed-official",
@@ -126969,7 +127003,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Hot Bird",
@@ -127916,13 +127950,13 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-transponder-only",
       "satellite": "Intelsat 20",
       "channelCount": 10,
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Intelsat",
@@ -128285,13 +128319,13 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-transponder-only",
       "satellite": "Intelsat 20",
       "channelCount": 4,
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Intelsat",
@@ -129042,13 +129076,13 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-transponder-only",
       "satellite": "Intelsat 20",
       "channelCount": 2,
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Intelsat",
@@ -130132,13 +130166,13 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-table-block",
       "satellite": "Intelsat 20",
       "channelCount": 3,
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Intelsat",
@@ -131470,7 +131504,7 @@
       "sourceUrl": "https://www.lyngsat.com/Intelsat-20.html",
       "officialSourceUrl": "https://www.lyngsat.com/Intelsat-20.html",
       "verifiedOn": "2026-05-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "2026-05-28",
       "frequencyToleranceMHz": 5,
       "sourceLastUpdated": "LyngSat Intelsat 20 checked",
@@ -131578,7 +131612,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Intelsat",
@@ -132590,13 +132624,13 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-table-block",
       "satellite": "Intelsat 20",
       "channelCount": 14,
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Intelsat",
@@ -133340,13 +133374,13 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-transponder-only",
       "satellite": "Intelsat 20",
       "channelCount": 2,
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Intelsat",
@@ -133985,7 +134019,7 @@
       "channelCount": 2,
       "sourceUrl": "https://www.lyngsat.com/packages/DSTV-South-Africa.html",
       "verifiedOn": "2026-05-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "sourceLastUpdated": "LyngSat DStv South Africa reference",
       "sourceAuditUrl": "https://www.lyngsat.com/packages/DSTV-South-Africa.html",
       "updatePolicy": "daily-refreshed-official",
@@ -134067,7 +134101,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Intelsat",
@@ -135120,7 +135154,7 @@
     {
       "satellite": "Intelsat 20",
       "orbit": "68.5E",
-      "channel": "Sentech، Go Digital South Africa promo، SABC 1، SABC 2، SABC 3، SABC Sport، SABC Education، Parliament TV Terrestrial، [SABC Encore test card]، SABC News، [Sentech info card]، E TV، Tshwane TV، [SABC Entertainment test card]، Vodacom TV، Jet TV، Jet Mart TV، Kruiskyk TV + 102 قناة أخرى",
+      "channel": "Sentech، Go Digital South Africa promo، SABC 1، SABC 2، SABC 3، SABC Sport، SABC Education، Parliament TV Terrestrial، [SABC Encore test card]، SABC News، [Sentech info card]، E TV، Tshwane TV، [SABC Entertainment test card]، Vodacom TV، Jet TV، Jet Mart TV، Kruiskyk TV + 103 قناة أخرى",
       "frequency": "11514",
       "pol": "V",
       "sr": "28750",
@@ -135250,12 +135284,13 @@
         "98 قناة أخرى",
         "99 قناة أخرى",
         "100 قناة أخرى",
-        "101 قناة أخرى"
+        "101 قناة أخرى",
+        "102 قناة أخرى"
       ],
-      "channelCount": 120,
+      "channelCount": 121,
       "sourceUrl": "https://www.lyngsat.com/packages/Openview.html",
       "verifiedOn": "2026-05-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "sourceLastUpdated": "LyngSat Openview reference",
       "sourceAuditUrl": "https://www.lyngsat.com/packages/Openview.html",
       "updatePolicy": "daily-refreshed-official",
@@ -135322,7 +135357,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Intelsat",
@@ -136353,7 +136388,7 @@
     {
       "satellite": "Intelsat 20",
       "orbit": "68.5E",
-      "channel": "Viewsat، Life Center Network، Homebase TV (South Africa)، LoveWorld Sat، RLW TV، Coza TV، Josmi TV، The Now Network، Salvation TV (Nigeria)، Ark TV، Remite TV Plus، Spirit & Bride Network، Sebioba Royal TV، ABN (Nigeria)، Foursquare TV، Impact TV Network (South Africa)، Yadah TV، Grace City TV Plus + 74 قناة أخرى",
+      "channel": "Viewsat، Life Center Network، Homebase TV (South Africa)، LoveWorld Sat، RLW TV، Coza TV، Josmi TV، The Now Network، Salvation TV (Nigeria)، Ark TV، Remite TV Plus، Spirit & Bride Network، Sebioba Royal TV، ABN (Nigeria)، Foursquare TV، Impact TV Network (South Africa)، Yadah TV، Grace City TV Plus + 75 قناة أخرى",
       "frequency": "12562",
       "pol": "H",
       "sr": "30000",
@@ -136455,12 +136490,13 @@
         "70 قناة أخرى",
         "71 قناة أخرى",
         "72 قناة أخرى",
-        "73 قناة أخرى"
+        "73 قناة أخرى",
+        "74 قناة أخرى"
       ],
-      "channelCount": 92,
+      "channelCount": 93,
       "sourceUrl": "https://www.lyngsat.com/Intelsat-20.html",
       "verifiedOn": "2026-05-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "sourceLastUpdated": "LyngSat Intelsat 20 reference",
       "sourceAuditUrl": "https://www.lyngsat.com/Intelsat-20.html",
       "updatePolicy": "daily-refreshed-official",
@@ -136520,7 +136556,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Intelsat",
@@ -137140,13 +137176,13 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-transponder-only",
       "satellite": "Intelsat 20",
       "channelCount": 1,
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Intelsat",
@@ -138162,7 +138198,7 @@
     {
       "satellite": "Intelsat 20",
       "orbit": "68.5E",
-      "channel": "Sentech، UBN، Prophetic Channel، Free Indeed TV، Mercy TV Plus، Praise TV (Nigeria)، Better Life TV، GM TV، Kingdom Life Network، Redemption TV Ministry، Fano TV (South Africa)، ROV TV، Agape TV، Champions TV Plus، Cii Radio، Salaam Media، Radio Islam International، Radio Al Ansaar + 40 قناة أخرى",
+      "channel": "Sentech، UBN، Prophetic Channel، Free Indeed TV، Mercy TV Plus، Praise TV (Nigeria)، Better Life TV، GM TV، Kingdom Life Network، Redemption TV Ministry، Fano TV (South Africa)، ROV TV، Agape TV، Champions TV Plus، Cii Radio، Salaam Media، Radio Islam International، Radio Al Ansaar + 41 قناة أخرى",
       "frequency": "12722",
       "pol": "V",
       "sr": "26657",
@@ -138230,13 +138266,14 @@
         "36 قناة أخرى",
         "37 قناة أخرى",
         "38 قناة أخرى",
-        "39 قناة أخرى"
+        "39 قناة أخرى",
+        "40 قناة أخرى"
       ],
-      "channelCount": 58,
+      "channelCount": 59,
       "sourceUrl": "https://www.lyngsat.com/Intelsat-20.html",
       "officialSourceUrl": "https://www.lyngsat.com/Intelsat-20.html",
       "verifiedOn": "2026-05-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "2026-05-28",
       "frequencyToleranceMHz": 5,
       "sourceLastUpdated": "LyngSat Intelsat 20 checked",
@@ -138374,7 +138411,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Intelsat",
@@ -148311,7 +148348,7 @@
     {
       "satellite": "Nilesat 201/301 + Eutelsat 7 West A",
       "orbit": "7W",
-      "channel": "Al-Nahar One، Al-Nahar Drama، CBC، CBC Sofra، CBC Drama، Extra News، Alhayat Muslsalat، SPACETOON ARABIC، Mix، HYA، AL SHARQIYA HD، Nom، Al Nahar، Al Nahar Drama، 5 Movies، Al Hayat Musalsalat، Space Toon 1، Hya + 35 قناة أخرى",
+      "channel": "Al-Nahar One، Al-Nahar Drama، CBC، CBC Sofra، CBC Drama، Extra News، Alhayat Muslsalat، SPACETOON ARABIC، Mix، HYA، AL SHARQIYA HD، Nom، Al Nahar، Al Nahar Drama، 5 Movies، Al Hayat Musalsalat، Space Toon 1، Hya + 36 قناة أخرى",
       "frequency": "11785",
       "pol": "V",
       "sr": "27500",
@@ -148374,13 +148411,14 @@
         "31 قناة أخرى",
         "32 قناة أخرى",
         "33 قناة أخرى",
-        "34 قناة أخرى"
+        "34 قناة أخرى",
+        "35 قناة أخرى"
       ],
-      "channelCount": 53,
+      "channelCount": 54,
       "sourceUrl": "https://tardod.com/satellites/sat-7w/",
       "officialSourceUrl": "https://nilesat.org/channels/",
       "verifiedOn": "2026-04-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "",
       "frequencyToleranceMHz": 5,
       "sourceLastUpdated": "KingOfSat 7W most recent updates 2026-04-25 + LyngSat 7W last updated 2026-04-28",
@@ -148604,7 +148642,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Nilesat",
@@ -148783,7 +148821,7 @@
     {
       "satellite": "Nilesat 201/301 + Eutelsat 7 West A",
       "orbit": "7W",
-      "channel": "MBN Alhurra HD، Palestine، Modern Mti، Egyptian TV HD، MBC Masr 2، ELMEHWAR، AlHadath Alyoum، Sada ElBalad 3، Sada El Balad، Sada El Balad 2، VOA IRAQ، Palestine Radio، ON Time Sports HD، 1 قناة أخرى، Mix Bel Araby، PSC - Palestinian Satellite Channel، Al Sabah TV، Al Mehwer TV + 37 قناة أخرى",
+      "channel": "MBN Alhurra HD، Palestine، Modern Mti، Egyptian TV HD، MBC Masr 2، ELMEHWAR، AlHadath Alyoum، Sada ElBalad 3، Sada El Balad، Sada El Balad 2، VOA IRAQ، Palestine Radio، ON Time Sports HD، 1 قناة أخرى، Mix Bel Araby، PSC - Palestinian Satellite Channel، Al Sabah TV، Al Mehwer TV + 38 قناة أخرى",
       "frequency": "11823",
       "pol": "V",
       "sr": "27500",
@@ -148848,13 +148886,14 @@
         "33 قناة أخرى",
         "34 قناة أخرى",
         "35 قناة أخرى",
-        "36 قناة أخرى"
+        "36 قناة أخرى",
+        "37 قناة أخرى"
       ],
-      "channelCount": 55,
+      "channelCount": 56,
       "sourceUrl": "https://www.facebook.com/OnTimeSports/posts/11977-%D9%86%D8%B2%D9%84-%D8%A7%D9%84%D8%AA%D8%B1%D8%AF%D8%AF-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF-%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A3%D9%88%D9%86-%D8%B3%D8%A8%D9%88%D8%B1%D8%AA-%D9%88%D8%A7%D8%AA%D9%81%D8%B1%D8%AC-%D8%A8%D8%A3%D8%B9%D9%84%D9%89-%D8%AC%D9%88%D8%AF%D8%A9/1518248512992325/",
       "officialSourceUrl": "https://www.facebook.com/OnTimeSports/posts/11977-%D9%86%D8%B2%D9%84-%D8%A7%D9%84%D8%AA%D8%B1%D8%AF%D8%AF-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF-%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A3%D9%88%D9%86-%D8%B3%D8%A8%D9%88%D8%B1%D8%AA-%D9%88%D8%A7%D8%AA%D9%81%D8%B1%D8%AC-%D8%A8%D8%A3%D8%B9%D9%84%D9%89-%D8%AC%D9%88%D8%AF%D8%A9/1518248512992325/",
       "verifiedOn": "2026-05-30",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "30-05-2026 عمّان",
       "frequencyToleranceMHz": 5,
       "sourceLastUpdated": "ON Sport / ON Time Sports May 2026 public update: new ON Sport HD/Plus/Max on 11977 V 27500; ON Time Sports HD also listed on 11823 V; Arabsat listing on 12379 H 27500.",
@@ -149113,7 +149152,7 @@
       "channelAccessNotes": {
         "Mix Bel Araby": "20 November 2026 source check: Nilesat official listing corroborates 11823 V 27500; KingOfSat lists the matching service as Clear."
       },
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Nilesat",
@@ -149216,7 +149255,7 @@
     {
       "satellite": "Nilesat 201/301 + Eutelsat 7 West A",
       "orbit": "7W",
-      "channel": "TeN TV، Nile News، Nile Comedy، Nile Life، Nile Drama، Nile Sport، Nile Cinema، Maspero Zaman، DRN Radio، BBC (A)، BBC (E)، Mix One، Radio Masr، Bakous Alexandaria، Aswan، BBC Horn of Africa، Mowagahat-8، ALWadi ALGaded + 47 قناة أخرى",
+      "channel": "TeN TV، Nile News، Nile Comedy، Nile Life، Nile Drama، Nile Sport، Nile Cinema، Maspero Zaman، DRN Radio، BBC (A)، BBC (E)، Mix One، Radio Masr، Bakous Alexandaria، Aswan، BBC Horn of Africa، Mowagahat-8، ALWadi ALGaded + 48 قناة أخرى",
       "frequency": "11843",
       "pol": "H",
       "sr": "27500",
@@ -149291,13 +149330,14 @@
         "43 قناة أخرى",
         "44 قناة أخرى",
         "45 قناة أخرى",
-        "46 قناة أخرى"
+        "46 قناة أخرى",
+        "47 قناة أخرى"
       ],
-      "channelCount": 65,
+      "channelCount": 66,
       "sourceUrl": "https://tardod.com/satellites/sat-7w/",
       "officialSourceUrl": "https://nilesat.org/channels/",
       "verifiedOn": "2026-04-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "",
       "frequencyToleranceMHz": 5,
       "sourceLastUpdated": "KingOfSat 7W most recent updates 2026-04-25 + LyngSat 7W last updated 2026-04-28",
@@ -149611,7 +149651,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Nilesat",
@@ -150035,7 +150075,7 @@
     {
       "satellite": "Nilesat 201/301 + Eutelsat 7 West A",
       "orbit": "7W",
-      "channel": "Bloomberg TV Europe، GMA Pinoy TV Middle East، GMA News TV، Motorvision+، Blippi & Friends، PBA Rush، Myx Middle East، GMA Life TV، Crime + Investigation UK، DZMM TeleRadyo Global، Cinema One Global، TFC Middle East، Kapatid Channel، MCM Top، RFM TV، Cine Mo!، ANC، History 2 Middle East + 46 قناة أخرى",
+      "channel": "Bloomberg TV Europe، GMA Pinoy TV Middle East، GMA News TV، Motorvision+، Blippi & Friends، PBA Rush، Myx Middle East، GMA Life TV، Crime + Investigation UK، DZMM TeleRadyo Global، Cinema One Global، TFC Middle East، Kapatid Channel، MCM Top، RFM TV، Cine Mo!، ANC، History 2 Middle East + 47 قناة أخرى",
       "frequency": "11881",
       "pol": "H",
       "sr": "30000",
@@ -150109,13 +150149,14 @@
         "42 قناة أخرى",
         "43 قناة أخرى",
         "44 قناة أخرى",
-        "45 قناة أخرى"
+        "45 قناة أخرى",
+        "46 قناة أخرى"
       ],
-      "channelCount": 64,
+      "channelCount": 65,
       "sourceUrl": "https://tardod.com/satellites/sat-7w/",
       "officialSourceUrl": "https://nilesat.org/channels/",
       "verifiedOn": "2026-04-29",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "29-04-2026 تدقيق باقة OSN",
       "frequencyToleranceMHz": 5,
       "sourceLastUpdated": "LyngSat OSN TV package last updated 2026-04-24",
@@ -150311,7 +150352,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Nilesat",
@@ -150382,7 +150423,7 @@
     {
       "satellite": "Nilesat 201/301 + Eutelsat 7 West A",
       "orbit": "7W",
-      "channel": "5 KIDS، TV5، ALFATH TV، Misr Al Zera3eya، Al Kawthar HD، Mazzika، Al Fath Sonnah TV، AlSaeedah، I Film Arabic، Nogoum FM TV، Al Ghad HD، Al Fath Al3amh، Al Alam HD، Nile FM، Nogoum FM، Radio Talavat، Radio 03 World Service، 5 قناة أخرى + 45 قناة أخرى",
+      "channel": "5 KIDS، TV5، ALFATH TV، Misr Al Zera3eya، Al Kawthar HD، Mazzika، Al Fath Sonnah TV، AlSaeedah، I Film Arabic، Nogoum FM TV، Al Ghad HD، Al Fath Al3amh، Al Alam HD، Nile FM، Nogoum FM، Radio Talavat، Radio 03 World Service، 5 قناة أخرى + 46 قناة أخرى",
       "frequency": "11900",
       "pol": "V",
       "sr": "27500",
@@ -150455,13 +150496,14 @@
         "41 قناة أخرى",
         "42 قناة أخرى",
         "43 قناة أخرى",
-        "44 قناة أخرى"
+        "44 قناة أخرى",
+        "45 قناة أخرى"
       ],
-      "channelCount": 63,
+      "channelCount": 64,
       "sourceUrl": "https://tardod.com/satellites/sat-7w/",
       "officialSourceUrl": "https://nilesat.org/channels/",
       "verifiedOn": "2026-04-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "",
       "frequencyToleranceMHz": 5,
       "sourceLastUpdated": "KingOfSat 7W most recent updates 2026-04-25 + LyngSat 7W last updated 2026-04-28",
@@ -150668,7 +150710,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Nilesat",
@@ -150761,7 +150803,7 @@
       "sourceUrl": "https://tardod.com/satellites/sat-7w/",
       "officialSourceUrl": "https://nilesat.org/channels/",
       "verifiedOn": "2026-04-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "",
       "frequencyToleranceMHz": 5,
       "sourceLastUpdated": "KingOfSat 7W most recent updates 2026-04-25 + LyngSat 7W last updated 2026-04-28",
@@ -150878,7 +150920,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Nilesat",
@@ -150914,7 +150956,7 @@
     {
       "satellite": "Nilesat 201/301 + Eutelsat 7 West A",
       "orbit": "7W",
-      "channel": "Press TV HD، AL SABAH، Mix Bel Araby، BAGHDAD TV، LIBYA ALHADATH HD، Syria News HD، AlAraby2، Al Thania، Syria TV 01، Revolution-SYR، AL QURAN-SYR، Damascus-Radio، Press TV، Test، Baghdad TV، Libya Alhadath HD، Syria News، Al Araby 2 + 40 قناة أخرى",
+      "channel": "Press TV HD، AL SABAH، Mix Bel Araby، BAGHDAD TV، LIBYA ALHADATH HD، Syria News HD، AlAraby2، Al Thania، Syria TV 01، Revolution-SYR، AL QURAN-SYR، Damascus-Radio، Press TV، Test، Baghdad TV، Libya Alhadath HD، Syria News، Al Araby 2 + 41 قناة أخرى",
       "frequency": "11938",
       "pol": "V",
       "sr": "30000",
@@ -150982,13 +151024,14 @@
         "36 قناة أخرى",
         "37 قناة أخرى",
         "38 قناة أخرى",
-        "39 قناة أخرى"
+        "39 قناة أخرى",
+        "40 قناة أخرى"
       ],
-      "channelCount": 58,
+      "channelCount": 59,
       "sourceUrl": "https://tardod.com/satellites/sat-7w/",
       "officialSourceUrl": "https://nilesat.org/channels/",
       "verifiedOn": "2026-04-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "",
       "frequencyToleranceMHz": 5,
       "sourceLastUpdated": "KingOfSat 7W most recent updates 2026-04-25 + LyngSat 7W last updated 2026-04-28",
@@ -151164,7 +151207,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Nilesat",
@@ -151850,7 +151893,7 @@
       "sourceUrl": "https://www.facebook.com/OnTimeSports/posts/11977-%D9%86%D8%B2%D9%84-%D8%A7%D9%84%D8%AA%D8%B1%D8%AF%D8%AF-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF-%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A3%D9%88%D9%86-%D8%B3%D8%A8%D9%88%D8%B1%D8%AA-%D9%88%D8%A7%D8%AA%D9%81%D8%B1%D8%AC-%D8%A8%D8%A3%D8%B9%D9%84%D9%89-%D8%AC%D9%88%D8%AF%D8%A9/1518248512992325/",
       "officialSourceUrl": "https://www.facebook.com/OnTimeSports/posts/11977-%D9%86%D8%B2%D9%84-%D8%A7%D9%84%D8%AA%D8%B1%D8%AF%D8%AF-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF-%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A3%D9%88%D9%86-%D8%B3%D8%A8%D9%88%D8%B1%D8%AA-%D9%88%D8%A7%D8%AA%D9%81%D8%B1%D8%AC-%D8%A8%D8%A3%D8%B9%D9%84%D9%89-%D8%AC%D9%88%D8%AF%D8%A9/1518248512992325/",
       "verifiedOn": "2026-05-30",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "30-05-2026 عمّان",
       "frequencyToleranceMHz": 5,
       "sourceLastUpdated": "ON Sport / ON Time Sports May 2026 public update: new ON Sport HD/Plus/Max on 11977 V 27500; ON Time Sports HD also listed on 11823 V; Arabsat listing on 12379 H 27500.",
@@ -152004,7 +152047,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Nilesat",
@@ -152073,7 +152116,7 @@
       "sourceUrl": "https://tardod.com/satellites/sat-7w/",
       "officialSourceUrl": "https://nilesat.org/channels/",
       "verifiedOn": "2026-04-29",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "29-04-2026 تدقيق باقة OSN",
       "frequencyToleranceMHz": 5,
       "sourceLastUpdated": "LyngSat OSN TV package last updated 2026-04-24",
@@ -152195,7 +152238,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Nilesat",
@@ -152265,7 +152308,7 @@
     {
       "satellite": "Nilesat 201/301 + Eutelsat 7 West A",
       "orbit": "7W",
-      "channel": "Al Kahera Wal Nas +2، CGTN، Sahar Kurdi، Libya Alrasmia، Lebanon TV، MBC MASR، HADRAMAUT TV، 2M Maroc، Aden TV، CGTN-Arabic، Alhayat 2، Al Shams Drama، etc، ON Sport SD، ON Sport Plus SD، ON Sport Max SD، Télé Liban، تلفزيون لبنان + 48 قناة أخرى",
+      "channel": "Al Kahera Wal Nas +2، CGTN، Sahar Kurdi، Libya Alrasmia، Lebanon TV، MBC MASR، HADRAMAUT TV، 2M Maroc، Aden TV، CGTN-Arabic، Alhayat 2، Al Shams Drama، etc، ON Sport SD، ON Sport Plus SD، ON Sport Max SD، Télé Liban، تلفزيون لبنان + 49 قناة أخرى",
       "frequency": "12015",
       "pol": "V",
       "sr": "27500",
@@ -152341,13 +152384,14 @@
         "44 قناة أخرى",
         "45 قناة أخرى",
         "46 قناة أخرى",
-        "47 قناة أخرى"
+        "47 قناة أخرى",
+        "48 قناة أخرى"
       ],
-      "channelCount": 66,
+      "channelCount": 67,
       "sourceUrl": "https://www.akhbarsat.com/تحديث-on-sport-plus-hd-تردد-قنوات-اون-سبورت-الجديد-ن/",
       "officialSourceUrl": "https://nilesat.org/channels/",
       "verifiedOn": "2026-05-01",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "01-05-2026 عمّان",
       "frequencyToleranceMHz": 5,
       "sourceLastUpdated": "AkhbarSat lists SD ON Sport package on 12015 V 27500.",
@@ -152725,7 +152769,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Nilesat",
@@ -152795,7 +152839,7 @@
     {
       "satellite": "Nilesat 201/301 + Eutelsat 7 West A",
       "orbit": "7W",
-      "channel": "Cima، AL NAHRAIN TV، Al Araby 2 HD، N Africa، Jordan، Jordan Sport HD، Almasalah، Iraq Now، Jordan Radio، a Konoz Alhayat، RT ARABIC SD، Quran Kareem Karak، Alburhan Roukia TV، Al Araby TV HD، Beity TV، Syria 2 HD، North Africa TV، RT Arabic + 38 قناة أخرى",
+      "channel": "Cima، AL NAHRAIN TV، Al Araby 2 HD، N Africa، Jordan، Jordan Sport HD، Almasalah، Iraq Now، Jordan Radio، a Konoz Alhayat، RT ARABIC SD، Quran Kareem Karak، Alburhan Roukia TV، Al Araby TV HD، Beity TV، Syria 2 HD، North Africa TV، RT Arabic + 39 قناة أخرى",
       "frequency": "12034",
       "pol": "H",
       "sr": "27500",
@@ -152861,13 +152905,14 @@
         "34 قناة أخرى",
         "35 قناة أخرى",
         "36 قناة أخرى",
-        "37 قناة أخرى"
+        "37 قناة أخرى",
+        "38 قناة أخرى"
       ],
-      "channelCount": 56,
+      "channelCount": 57,
       "sourceUrl": "https://tardod.com/satellites/sat-7w/",
       "officialSourceUrl": "https://nilesat.org/channels/",
       "verifiedOn": "2026-04-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "",
       "frequencyToleranceMHz": 5,
       "sourceLastUpdated": "KingOfSat 7W most recent updates 2026-04-25 + LyngSat 7W last updated 2026-04-28",
@@ -153045,7 +153090,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Nilesat",
@@ -153487,7 +153532,7 @@
       "sourceUrl": "https://tardod.com/satellites/sat-7w/",
       "officialSourceUrl": "https://nilesat.org/channels/",
       "verifiedOn": "2026-04-29",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "29-04-2026 تدقيق باقة OSN",
       "frequencyToleranceMHz": 5,
       "sourceLastUpdated": "LyngSat OSN TV package last updated 2026-04-24",
@@ -153645,7 +153690,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Nilesat",
@@ -154030,7 +154075,7 @@
       "sourceUrl": "https://tardod.com/satellites/sat-7w/",
       "officialSourceUrl": "https://nilesat.org/channels/",
       "verifiedOn": "2026-04-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "",
       "frequencyToleranceMHz": 5,
       "sourceLastUpdated": "KingOfSat 7W most recent updates 2026-04-25 + LyngSat 7W last updated 2026-04-28",
@@ -154255,7 +154300,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Nilesat",
@@ -154358,7 +154403,7 @@
     {
       "satellite": "Nilesat 201/301 + Eutelsat 7 West A",
       "orbit": "7W",
-      "channel": "Saudi TV، Thikrayatt، SBC، Al Ekhbaria، Saudia Alaan TV، Holy Quran Radio، Saudi Radio 1، Saudi Radio 2، European Radio، Nedaa El Islam، Ekhbaria، Mowajahat، Bengali، French، Pishto، Houna alazm، Khozama، Saudi CH For Quran + 50 قناة أخرى",
+      "channel": "Saudi TV، Thikrayatt، SBC، Al Ekhbaria، Saudia Alaan TV، Holy Quran Radio، Saudi Radio 1، Saudi Radio 2، European Radio، Nedaa El Islam، Ekhbaria، Mowajahat، Bengali، French، Pishto، Houna alazm، Khozama، Saudi CH For Quran + 51 قناة أخرى",
       "frequency": "12149",
       "pol": "H",
       "sr": "27500",
@@ -154436,13 +154481,14 @@
         "46 قناة أخرى",
         "47 قناة أخرى",
         "48 قناة أخرى",
-        "49 قناة أخرى"
+        "49 قناة أخرى",
+        "50 قناة أخرى"
       ],
-      "channelCount": 68,
+      "channelCount": 69,
       "sourceUrl": "https://tardod.com/satellites/sat-7w/",
       "officialSourceUrl": "https://nilesat.org/channels/",
       "verifiedOn": "2026-04-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "",
       "frequencyToleranceMHz": 5,
       "sourceLastUpdated": "KingOfSat 7W most recent updates 2026-04-25 + LyngSat 7W last updated 2026-04-28",
@@ -154772,7 +154818,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Nilesat",
@@ -154972,7 +155018,7 @@
     {
       "satellite": "Nilesat 201/301 + Eutelsat 7 West A",
       "orbit": "7W",
-      "channel": "BBC Arabic، ALhayat، France 24، Alhayat We Alnas، AlHayat 3، Al Aoula inter، AlHayat Sport، A TV، Al Alam Syria، ALSahraa HD، ALhayah ALaan، Madrastna 3، Al Hayat، Test، France 24 (in Arabic)، AlHayat HD، Al Aoula Inter، Al Alam Syria TV + 37 قناة أخرى",
+      "channel": "BBC Arabic، ALhayat، France 24، Alhayat We Alnas، AlHayat 3، Al Aoula inter، AlHayat Sport، A TV، Al Alam Syria، ALSahraa HD، ALhayah ALaan، Madrastna 3، Al Hayat، Test، France 24 (in Arabic)، AlHayat HD، Al Aoula Inter، Al Alam Syria TV + 38 قناة أخرى",
       "frequency": "12207",
       "pol": "V",
       "sr": "27500",
@@ -155037,13 +155083,14 @@
         "33 قناة أخرى",
         "34 قناة أخرى",
         "35 قناة أخرى",
-        "36 قناة أخرى"
+        "36 قناة أخرى",
+        "37 قناة أخرى"
       ],
-      "channelCount": 55,
+      "channelCount": 56,
       "sourceUrl": "https://tardod.com/satellites/sat-7w/",
       "officialSourceUrl": "https://nilesat.org/channels/",
       "verifiedOn": "2026-04-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "",
       "frequencyToleranceMHz": 5,
       "sourceLastUpdated": "KingOfSat 7W most recent updates 2026-04-25 + LyngSat 7W last updated 2026-04-28",
@@ -155234,7 +155281,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Nilesat",
@@ -155337,7 +155384,7 @@
       "sourceUrl": "https://tardod.com/satellites/sat-7w/",
       "officialSourceUrl": "https://nilesat.org/channels/",
       "verifiedOn": "2026-04-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "",
       "frequencyToleranceMHz": 5,
       "sourceLastUpdated": "KingOfSat 7W most recent updates 2026-04-25 + LyngSat 7W last updated 2026-04-28",
@@ -155506,7 +155553,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Nilesat",
@@ -168095,7 +168142,7 @@
       "channelCount": 12,
       "sourceUrl": "https://www.lyngsat.com/tvchannels/tr/TRT-4K.html",
       "verifiedOn": "2026-05-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "sourceLastUpdated": "LyngSat TRT 4K reference",
       "sourceAuditUrl": "https://www.lyngsat.com/tvchannels/tr/TRT-4K.html",
       "updatePolicy": "daily-refreshed-official",
@@ -168271,7 +168318,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satellite": "Türksat 4A",
@@ -168364,7 +168411,7 @@
     {
       "satellite": "Türksat 4A",
       "orbit": "42E",
-      "channel": "Kanal D، Show TV، Star TV، Kanal 7، Beyaz TV، TV8، TRT 1، TRT Haber HD، TRT Avaz HD، TRT 3 Spor، TRT 2 HD، TRT Müzik، TRT Spor 2 HD، RADYO 1، RADYO 3، RADYO GAP، TRT FM، TRT Radyo Haber + 58 قناة أخرى",
+      "channel": "Kanal D، Show TV، Star TV، Kanal 7، Beyaz TV، TV8، TRT 1، TRT Haber HD، TRT Avaz HD، TRT 3 Spor، TRT 2 HD، TRT Müzik، TRT Spor 2 HD، RADYO 1، RADYO 3، RADYO GAP، TRT FM، TRT Radyo Haber + 59 قناة أخرى",
       "frequency": "11958",
       "pol": "V",
       "sr": "27500",
@@ -168450,13 +168497,14 @@
         "54 قناة أخرى",
         "55 قناة أخرى",
         "56 قناة أخرى",
-        "57 قناة أخرى"
+        "57 قناة أخرى",
+        "58 قناة أخرى"
       ],
-      "channelCount": 76,
+      "channelCount": 77,
       "sourceUrl": "https://www.lyngsat.com/Turksat-3A-4A-5B.html",
       "officialSourceUrl": "https://www.lyngsat.com/Turksat-3A-4A-5B.html",
       "verifiedOn": "2026-05-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "2026-05-28",
       "frequencyToleranceMHz": 5,
       "sourceLastUpdated": "LyngSat Türksat checked 2026-05-26",
@@ -168561,7 +168609,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satellite": "Türksat 4A",
@@ -169057,7 +169105,7 @@
     {
       "satellite": "Türksat 4A",
       "orbit": "42E",
-      "channel": "TRT 4K، TRT 1 HD، beIN Sports Haber، TV8 HD، Kanal D HD، TGRT Haber HD، TRT Diyanet HD، TRT Belgesel HD، Halk TV، SToon TV، POLIS RADYOSU، DIYANET RADYO، KUR AN RADYO، RISALET RADYO، KUPE FM، BEST FM، KARADENIZ FM، BAYRAM FM + 39 قناة أخرى",
+      "channel": "TRT 4K، TRT 1 HD، beIN Sports Haber، TV8 HD، Kanal D HD، TGRT Haber HD، TRT Diyanet HD، TRT Belgesel HD، Halk TV، SToon TV، POLIS RADYOSU، DIYANET RADYO، KUR AN RADYO، RISALET RADYO، KUPE FM، BEST FM، KARADENIZ FM، BAYRAM FM + 40 قناة أخرى",
       "frequency": "12380",
       "pol": "V",
       "sr": "27500",
@@ -169124,13 +169172,14 @@
         "35 قناة أخرى",
         "36 قناة أخرى",
         "37 قناة أخرى",
-        "38 قناة أخرى"
+        "38 قناة أخرى",
+        "39 قناة أخرى"
       ],
-      "channelCount": 57,
+      "channelCount": 58,
       "sourceUrl": "https://www.lyngsat.com/Turksat-3A-4A-5B.html",
       "officialSourceUrl": "https://www.lyngsat.com/Turksat-3A-4A-5B.html",
       "verifiedOn": "2026-05-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "lastCheckedDisplay": "2026-05-28",
       "frequencyToleranceMHz": 5,
       "sourceLastUpdated": "LyngSat Türksat checked 2026-05-26",
@@ -169249,7 +169298,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satellite": "Türksat 4A",
@@ -169878,13 +169927,13 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-transponder-only",
       "satellite": "Türksat position",
       "channelCount": 5,
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Türksat",
@@ -171377,13 +171426,13 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-transponder-only",
       "satellite": "Türksat position",
       "channelCount": 5,
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Türksat",
@@ -172461,13 +172510,13 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-transponder-only",
       "satellite": "Türksat position",
       "channelCount": 11,
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Türksat",
@@ -177902,13 +177951,13 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-transponder-only",
       "satellite": "Türksat position",
       "channelCount": 2,
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Türksat",
@@ -178100,13 +178149,13 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-transponder-only",
       "satellite": "Türksat position",
       "channelCount": 4,
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Türksat",
@@ -178821,13 +178870,13 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-transponder-only",
       "satellite": "Türksat position",
       "channelCount": 7,
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Türksat",
@@ -178887,13 +178936,13 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-transponder-only",
       "satellite": "Türksat position",
       "channelCount": 2,
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Türksat",
@@ -179966,7 +180015,7 @@
       "system": "DVB-S",
       "mod": "QPSK",
       "dataQuality": "kingofsat-labeled-transponder",
-      "channel": "DC-1، Persian Series، kanal jadid، ICC TV، Persian Top Toon، TooshehTV، Chancetel، VOX2 TV، Persian Movie، NT Test Card 6، A TV، Ganje Hozour، Didgah TV، Khane Honarmandan، Persian One TV، Persian Classic، Tapesh TV، TIN TV + 53 قناة أخرى",
+      "channel": "DC-1، Persian Series، kanal jadid، ICC TV، Persian Top Toon، TooshehTV، Chancetel، VOX2 TV، Persian Movie، NT Test Card 6، A TV، Ganje Hozour، Didgah TV، Khane Honarmandan، Persian One TV، Persian Classic، Tapesh TV، TIN TV + 54 قناة أخرى",
       "channels": [
         "DC-1",
         "Persian Series",
@@ -180038,7 +180087,8 @@
         "49 قناة أخرى",
         "50 قناة أخرى",
         "51 قناة أخرى",
-        "52 قناة أخرى"
+        "52 قناة أخرى",
+        "53 قناة أخرى"
       ],
       "source": "KingOfSat 52.5E all services + KingOfSat 52.5E all services + KingOfSat 52.5E frequency rows + DTHSat Al Yah 1 52.5E current channel table + KingOfSat 52.5E all services + KingOfSat 52.5E frequency rows + DTHSat Al Yah 1 52.5E current channel table + KingOfSat 52.5E all services + KingOfSat 52.5E frequency rows + DTHSat Al Yah 1 52.5E current chann",
       "sourceUrl": "https://en.kingofsat.net/pos-52.5E",
@@ -180047,11 +180097,11 @@
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
       "satellite": "Al Yah 1",
-      "channelCount": 71,
+      "channelCount": 72,
       "confidence": 98,
       "baseline": true,
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satellite": "Al Yah 1",
@@ -182082,7 +182132,7 @@
     {
       "satellite": "Al Yah 1",
       "orbit": "52.5E",
-      "channel": "Marjaeyat TV Persian، Imam Hussein TV 1، Towheed TV، Channel One، Ganj e Hozour TV 2، BeitolAbbas TV Channel، MITV، Marjaeyat، Imam Hussein TV، Aryen TV، NT TESTCARD 10، NT TESTCARD 22، Channel One (Farsi)، NT TESTCARD 1، NT TESTCARD 3، Ganj e Hozour TV، Beitol Abbas، MITV (Mohajer International TV) + 39 قناة أخرى",
+      "channel": "Marjaeyat TV Persian، Imam Hussein TV 1، Towheed TV، Channel One، Ganj e Hozour TV 2، BeitolAbbas TV Channel، MITV، Marjaeyat، Imam Hussein TV، Aryen TV، NT TESTCARD 10، NT TESTCARD 22، Channel One (Farsi)، NT TESTCARD 1، NT TESTCARD 3، Ganj e Hozour TV، Beitol Abbas، MITV (Mohajer International TV) + 40 قناة أخرى",
       "frequency": "12073",
       "pol": "V",
       "sr": "27500",
@@ -182149,12 +182199,13 @@
         "35 قناة أخرى",
         "36 قناة أخرى",
         "37 قناة أخرى",
-        "38 قناة أخرى"
+        "38 قناة أخرى",
+        "39 قناة أخرى"
       ],
-      "channelCount": 57,
+      "channelCount": 58,
       "sourceUrl": "https://www.lyngsat.com/Al-Yah-1.html",
       "verifiedOn": "2026-05-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "sourceLastUpdated": "LyngSat Al Yah 1 last updated 2026-05-26",
       "sourceAuditUrl": "https://www.lyngsat.com/Al-Yah-1.html",
       "updatePolicy": "daily-refreshed-official",
@@ -182254,7 +182305,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Yahsat",
@@ -182477,7 +182528,7 @@
       "channelCount": 7,
       "sourceUrl": "https://www.lyngsat.com/Al-Yah-1.html",
       "verifiedOn": "2026-05-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "sourceLastUpdated": "LyngSat Al Yah 1 last updated 2026-05-26",
       "sourceAuditUrl": "https://www.lyngsat.com/Al-Yah-1.html",
       "updatePolicy": "daily-refreshed-official",
@@ -182623,7 +182674,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Yahsat",
@@ -182687,13 +182738,13 @@
       "authority": "reference",
       "trust": "trusted-reference",
       "updatePolicy": "daily-refreshed-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 98,
       "dataQuality": "parsed-table-block",
       "satellite": "Al Yah 1",
       "channelCount": 4,
       "baseline": true,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Yahsat",
@@ -182796,7 +182847,7 @@
       "channelCount": 16,
       "sourceUrl": "https://www.lyngsat.com/Al-Yah-1.html",
       "verifiedOn": "2026-05-28",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "sourceLastUpdated": "LyngSat Al Yah 1 last updated 2026-05-26",
       "sourceAuditUrl": "https://www.lyngsat.com/Al-Yah-1.html",
       "updatePolicy": "daily-refreshed-official",
@@ -182940,7 +182991,7 @@
       },
       "baseline": true,
       "confidence": 100,
-      "lastConfirmedAt": "2026-12-26T11:37:41.605Z"
+      "lastConfirmedAt": "2026-12-27T11:44:54.593Z"
     },
     {
       "satelliteGroup": "Yahsat",
@@ -183726,7 +183777,7 @@
     {
       "group": "Arabsat / BADR",
       "frequencies": 255,
-      "channelEntries": 1546,
+      "channelEntries": 1560,
       "frequenciesObserved": 40,
       "channelEntriesObserved": 655,
       "respondingPublishers": [
@@ -183738,7 +183789,7 @@
     {
       "group": "Astra",
       "frequencies": 662,
-      "channelEntries": 925,
+      "channelEntries": 926,
       "frequenciesObserved": 7,
       "channelEntriesObserved": 74,
       "respondingPublishers": [
@@ -183772,7 +183823,7 @@
     {
       "group": "Eutelsat 16E",
       "frequencies": 389,
-      "channelEntries": 964,
+      "channelEntries": 969,
       "frequenciesObserved": 11,
       "channelEntriesObserved": 281,
       "respondingPublishers": [
@@ -183784,7 +183835,7 @@
     {
       "group": "Eutelsat 36E",
       "frequencies": 421,
-      "channelEntries": 680,
+      "channelEntries": 681,
       "frequenciesObserved": 30,
       "channelEntriesObserved": 67,
       "respondingPublishers": [
@@ -183796,7 +183847,7 @@
     {
       "group": "Eutelsat 9E",
       "frequencies": 142,
-      "channelEntries": 730,
+      "channelEntries": 735,
       "frequenciesObserved": 20,
       "channelEntriesObserved": 274,
       "respondingPublishers": [
@@ -183808,7 +183859,7 @@
     {
       "group": "Hellas Sat",
       "frequencies": 296,
-      "channelEntries": 470,
+      "channelEntries": 471,
       "frequenciesObserved": 16,
       "channelEntriesObserved": 75,
       "respondingPublishers": [
@@ -183820,7 +183871,7 @@
     {
       "group": "Hot Bird",
       "frequencies": 392,
-      "channelEntries": 1405,
+      "channelEntries": 1412,
       "frequenciesObserved": 29,
       "channelEntriesObserved": 489,
       "respondingPublishers": [
@@ -183832,7 +183883,7 @@
     {
       "group": "Intelsat",
       "frequencies": 292,
-      "channelEntries": 818,
+      "channelEntries": 821,
       "frequenciesObserved": 12,
       "channelEntriesObserved": 198,
       "respondingPublishers": [
@@ -183844,7 +183895,7 @@
     {
       "group": "Nilesat",
       "frequencies": 377,
-      "channelEntries": 1909,
+      "channelEntries": 1919,
       "frequenciesObserved": 16,
       "channelEntriesObserved": 220,
       "respondingPublishers": [
@@ -183856,7 +183907,7 @@
     {
       "group": "Türksat",
       "frequencies": 317,
-      "channelEntries": 538,
+      "channelEntries": 540,
       "frequenciesObserved": 10,
       "channelEntriesObserved": 84,
       "respondingPublishers": [
@@ -183868,7 +183919,7 @@
     {
       "group": "Yahsat",
       "frequencies": 80,
-      "channelEntries": 454,
+      "channelEntries": 456,
       "frequenciesObserved": 5,
       "channelEntriesObserved": 53,
       "respondingPublishers": [
@@ -183925,7 +183976,7 @@
       "authority": "official",
       "trust": "official",
       "updatePolicy": "auto-added-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 92,
       "dataQuality": "parsed-dthsat-flexible-table",
       "satellite": "Nilesat 201/301 + Eutelsat 7 West A",
@@ -183973,7 +184024,7 @@
       "authority": "official",
       "trust": "official",
       "updatePolicy": "auto-added-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 92,
       "dataQuality": "parsed-dthsat-flexible-table",
       "satellite": "Nilesat 201/301 + Eutelsat 7 West A",
@@ -184009,7 +184060,7 @@
       "authority": "official",
       "trust": "official",
       "updatePolicy": "auto-added-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 92,
       "dataQuality": "parsed-dthsat-flexible-table",
       "satellite": "Nilesat 201/301 + Eutelsat 7 West A",
@@ -184056,7 +184107,7 @@
       "authority": "official",
       "trust": "official",
       "updatePolicy": "auto-added-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 92,
       "dataQuality": "parsed-dthsat-flexible-table",
       "satellite": "Nilesat 201/301 + Eutelsat 7 West A",
@@ -184100,7 +184151,7 @@
       "authority": "official",
       "trust": "official",
       "updatePolicy": "auto-added-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 92,
       "dataQuality": "parsed-dthsat-flexible-table",
       "satellite": "Nilesat 201/301 + Eutelsat 7 West A",
@@ -184152,7 +184203,7 @@
       "authority": "official",
       "trust": "official",
       "updatePolicy": "auto-added-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 92,
       "dataQuality": "parsed-dthsat-flexible-table",
       "satellite": "Nilesat 201/301 + Eutelsat 7 West A",
@@ -184202,7 +184253,7 @@
       "authority": "official",
       "trust": "official",
       "updatePolicy": "auto-added-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 92,
       "dataQuality": "parsed-dthsat-flexible-table",
       "satellite": "Nilesat 201/301 + Eutelsat 7 West A",
@@ -184242,7 +184293,7 @@
       "authority": "official",
       "trust": "official",
       "updatePolicy": "auto-added-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 92,
       "dataQuality": "parsed-dthsat-flexible-table",
       "satellite": "Nilesat 201/301 + Eutelsat 7 West A",
@@ -184292,7 +184343,7 @@
       "authority": "official",
       "trust": "official",
       "updatePolicy": "auto-added-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 92,
       "dataQuality": "parsed-dthsat-flexible-table",
       "satellite": "Nilesat 201/301 + Eutelsat 7 West A",
@@ -184344,7 +184395,7 @@
       "authority": "official",
       "trust": "official",
       "updatePolicy": "auto-added-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 92,
       "dataQuality": "parsed-dthsat-flexible-table",
       "satellite": "Nilesat 201/301 + Eutelsat 7 West A",
@@ -184393,7 +184444,7 @@
       "authority": "official",
       "trust": "official",
       "updatePolicy": "auto-added-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 92,
       "dataQuality": "parsed-dthsat-flexible-table",
       "satellite": "Nilesat 201/301 + Eutelsat 7 West A",
@@ -184438,7 +184489,7 @@
       "authority": "official",
       "trust": "official",
       "updatePolicy": "auto-added-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 92,
       "dataQuality": "parsed-dthsat-flexible-table",
       "satellite": "Nilesat 201/301 + Eutelsat 7 West A",
@@ -184482,7 +184533,7 @@
       "authority": "official",
       "trust": "official",
       "updatePolicy": "auto-added-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 92,
       "dataQuality": "parsed-dthsat-flexible-table",
       "satellite": "Nilesat 201/301 + Eutelsat 7 West A",
@@ -184540,7 +184591,7 @@
       "authority": "official",
       "trust": "official",
       "updatePolicy": "auto-added-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 92,
       "dataQuality": "parsed-dthsat-flexible-table",
       "satellite": "Nilesat 201/301 + Eutelsat 7 West A",
@@ -184575,7 +184626,7 @@
       "authority": "official",
       "trust": "official",
       "updatePolicy": "auto-added-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 92,
       "dataQuality": "parsed-dthsat-flexible-table",
       "satellite": "Nilesat 201/301 + Eutelsat 7 West A",
@@ -184638,7 +184689,7 @@
       "authority": "official",
       "trust": "official",
       "updatePolicy": "auto-added-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 92,
       "dataQuality": "parsed-dthsat-flexible-table",
       "satellite": "Nilesat 201/301 + Eutelsat 7 West A",
@@ -184697,7 +184748,7 @@
       "authority": "official",
       "trust": "official",
       "updatePolicy": "auto-added-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 92,
       "dataQuality": "parsed-dthsat-flexible-table",
       "satellite": "Nilesat 201/301 + Eutelsat 7 West A",
@@ -184732,7 +184783,7 @@
       "authority": "official",
       "trust": "official",
       "updatePolicy": "auto-added-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 92,
       "dataQuality": "parsed-dthsat-flexible-table",
       "satellite": "Nilesat 201/301 + Eutelsat 7 West A",
@@ -184770,7 +184821,7 @@
       "authority": "official",
       "trust": "official",
       "updatePolicy": "auto-added-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 92,
       "dataQuality": "parsed-dthsat-flexible-table",
       "satellite": "Nilesat 201/301 + Eutelsat 7 West A",
@@ -184835,7 +184886,7 @@
       "authority": "official",
       "trust": "official",
       "updatePolicy": "auto-added-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 92,
       "dataQuality": "parsed-dthsat-flexible-table",
       "satellite": "Nilesat 201/301 + Eutelsat 7 West A",
@@ -184870,7 +184921,7 @@
       "authority": "official",
       "trust": "official",
       "updatePolicy": "auto-added-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 92,
       "dataQuality": "parsed-dthsat-flexible-table",
       "satellite": "Nilesat 201/301 + Eutelsat 7 West A",
@@ -184918,7 +184969,7 @@
       "authority": "official",
       "trust": "official",
       "updatePolicy": "auto-added-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 92,
       "dataQuality": "parsed-dthsat-flexible-table",
       "satellite": "Nilesat 201/301 + Eutelsat 7 West A",
@@ -184953,7 +185004,7 @@
       "authority": "official",
       "trust": "official",
       "updatePolicy": "auto-added-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 92,
       "dataQuality": "parsed-dthsat-flexible-table",
       "satellite": "Nilesat 201/301 + Eutelsat 7 West A",
@@ -185010,7 +185061,7 @@
       "authority": "official",
       "trust": "official",
       "updatePolicy": "auto-added-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 92,
       "dataQuality": "parsed-dthsat-flexible-table",
       "satellite": "Nilesat 201/301 + Eutelsat 7 West A",
@@ -185056,7 +185107,7 @@
       "authority": "official",
       "trust": "official",
       "updatePolicy": "auto-added-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 92,
       "dataQuality": "parsed-dthsat-flexible-table",
       "satellite": "Nilesat 201/301 + Eutelsat 7 West A",
@@ -185098,7 +185149,7 @@
       "authority": "official",
       "trust": "official",
       "updatePolicy": "auto-added-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 92,
       "dataQuality": "parsed-dthsat-flexible-table",
       "satellite": "Nilesat 201/301 + Eutelsat 7 West A",
@@ -185143,7 +185194,7 @@
       "authority": "official",
       "trust": "official",
       "updatePolicy": "auto-added-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 92,
       "dataQuality": "parsed-dthsat-flexible-table",
       "satellite": "Nilesat 201/301 + Eutelsat 7 West A",
@@ -185204,7 +185255,7 @@
       "authority": "official",
       "trust": "official",
       "updatePolicy": "auto-added-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 92,
       "dataQuality": "parsed-dthsat-flexible-table",
       "satellite": "Nilesat 201/301 + Eutelsat 7 West A",
@@ -185253,7 +185304,7 @@
       "authority": "official",
       "trust": "official",
       "updatePolicy": "auto-added-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 92,
       "dataQuality": "parsed-dthsat-flexible-table",
       "satellite": "Nilesat 201/301 + Eutelsat 7 West A",
@@ -185292,7 +185343,7 @@
       "authority": "official",
       "trust": "official",
       "updatePolicy": "auto-added-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 92,
       "dataQuality": "parsed-dthsat-flexible-table",
       "satellite": "Nilesat 201/301 + Eutelsat 7 West A",
@@ -185336,7 +185387,7 @@
       "authority": "official",
       "trust": "official",
       "updatePolicy": "auto-added-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 92,
       "dataQuality": "parsed-dthsat-flexible-table",
       "satellite": "Nilesat 201/301 + Eutelsat 7 West A",
@@ -185372,7 +185423,7 @@
       "authority": "official",
       "trust": "official",
       "updatePolicy": "auto-added-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 92,
       "dataQuality": "parsed-dthsat-flexible-table",
       "satellite": "Nilesat 201/301 + Eutelsat 7 West A",
@@ -185426,7 +185477,7 @@
       "authority": "official",
       "trust": "official",
       "updatePolicy": "auto-added-official",
-      "lastCheckedAt": "2026-12-26T11:37:41.605Z",
+      "lastCheckedAt": "2026-12-27T11:44:54.593Z",
       "confidence": 92,
       "dataQuality": "parsed-dthsat-flexible-table",
       "satellite": "Nilesat 201/301 + Eutelsat 7 West A",
