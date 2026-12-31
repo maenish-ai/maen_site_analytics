@@ -1,12 +1,12 @@
 {
   "ok": true,
   "strategy": "versioned-static-json",
-  "updatedAt": "2026-12-30T12:46:20.356Z",
+  "updatedAt": "2026-12-31T13:00:21.615Z",
   "count": 4008,
-  "version": "20261230",
-  "dataFile": "/frequencies/frequency-data.v20261230.json",
+  "version": "20261231",
+  "dataFile": "/frequencies/frequency-data.v20261231.json",
   "canonicalFile": "/frequencies/frequency-data.json",
   "searchIndexFile": "/frequencies/search-index.json",
-  "generatedAt": "2026-12-30T12:46:21.741Z",
+  "generatedAt": "2026-12-31T13:00:22.609Z",
   "cachePolicy": "HTML loads this tiny manifest with no-cache, then loads the versioned JSON with normal immutable cache behavior. This lowers repeated Netlify/Cloudflare bandwidth."
 }
